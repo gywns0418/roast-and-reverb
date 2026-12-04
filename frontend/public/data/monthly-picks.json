@@ -3,6 +3,5269 @@
   "products": [
     {
       "schemaVersion": 1,
+      "title": "[12월 커피 월픽 (12/1~12/31)] 클라리멘토",
+      "edition": "regular",
+      "month": "2026-12",
+      "saleStart": "2026-12-01",
+      "saleEnd": "2026-12-31",
+      "roastery": "클라리멘토",
+      "sourceUrl": "https://unspecialty.com/product/detail.html?product_no=1148",
+      "detailSourceUrl": "https://d22c6ea6lqg2pi.cloudfront.net/CLARIMENTO2/CLARIMENTO2.json",
+      "sourceCheckedAt": "2026-12-04T03:31:21.995Z",
+      "items": [
+        {
+          "id": "1148-bd229c7e1",
+          "name": "오렌지 코지 (언스페셜티 블렌드)",
+          "originalName": "오렌지 코지 (언스페셜티 블렌드)",
+          "nameEnglish": "Orange Cozy",
+          "category": "unspecialty blend",
+          "origin": "",
+          "region": "",
+          "variety": "",
+          "process": "",
+          "roast": "",
+          "flavors": [
+            "오렌지필",
+            "복숭아",
+            "복합적인"
+          ],
+          "flavorColors": [
+            "#ff9e00",
+            "#ffb4a2",
+            "#fec89a"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "COZY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "오렌지필, 복숭아, 복합적인"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #104.5 / GIESEN W15"
+            },
+            {
+              "label": "블렌드 구성",
+              "value": "Ethiopia Nordic Approach Nano Challa Heirloom Washed 50% / El Salvador El Corozo Bourbon Washed 50%"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 2
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 2
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 19000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-11-30T18:20:15+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": ""
+        },
+        {
+          "id": "1148-b307b98d5",
+          "name": "에메랄드 블룸 (언스페셜티 블렌드)",
+          "originalName": "에메랄드 블룸 (언스페셜티 블렌드)",
+          "nameEnglish": "Emerald Bloom",
+          "category": "unspecialty blend",
+          "origin": "",
+          "region": "",
+          "variety": "",
+          "process": "",
+          "roast": "",
+          "flavors": [
+            "화이트 플로럴",
+            "황도",
+            "청포도",
+            "솜사탕"
+          ],
+          "flavorColors": [
+            "#fbc97a",
+            "#fdfcdc",
+            "#d9ed92"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "BLOOM"
+            },
+            {
+              "label": "컵 노트",
+              "value": "화이트 플로럴, 황도, 청포도, 솜사탕"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #99.6 / GIESEN W15"
+            },
+            {
+              "label": "블렌드 구성",
+              "value": "Ethiopia Bensa Bekele Yututie 74112, 74158 Natural 55% / Ethiopia Geshe Heirloom Modified Washed 45%"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 2
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 21000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-12-04T02:39:24+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": ""
+        },
+        {
+          "id": "1148-bbced2d77",
+          "name": "핑크 이그조틱 (언스페셜티 블렌드)",
+          "originalName": "핑크 이그조틱 (언스페셜티 블렌드)",
+          "nameEnglish": "Pink Exotic",
+          "category": "unspecialty blend",
+          "origin": "",
+          "region": "",
+          "variety": "",
+          "process": "",
+          "roast": "",
+          "flavors": [
+            "라벤더",
+            "핑크 구아바",
+            "라즈베리",
+            "수마크(Sumac)",
+            "브라운 슈거"
+          ],
+          "flavorColors": [
+            "#cdb4db",
+            "#f18ca0",
+            "#fed7da"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "EXOTIC"
+            },
+            {
+              "label": "컵 노트",
+              "value": "라벤더, 핑크 구아바, 라즈베리, 수마크(Sumac), 브라운 슈거"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #98.8 / GIESEN W15"
+            },
+            {
+              "label": "블렌드 구성",
+              "value": "Ethiopia Murago Basha Bekele 74112, 74158 Natural 65% / Mexico El Cuervo Geisha Natural 35%"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 4
+            },
+            {
+              "label": "발효도",
+              "value": 4
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 23000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-12-03T17:00:31+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": ""
+        },
+        {
+          "id": "1148-bf98c147e",
+          "name": "바이올렛 주시 (언스페셜티 블렌드)",
+          "originalName": "[12.4 오픈] 바이올렛 주시 (언스페셜티 블렌드)",
+          "nameEnglish": "Violet Juicy",
+          "category": "unspecialty blend",
+          "origin": "",
+          "region": "",
+          "variety": "",
+          "process": "",
+          "roast": "",
+          "flavors": [
+            "포도",
+            "블랙커런트",
+            "무화과",
+            "잘 익은 석류"
+          ],
+          "flavorColors": [
+            "#b5358a",
+            "#5b2c5e",
+            "#bfa0db"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "JUICY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "포도, 블랙커런트, 무화과, 잘 익은 석류"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #99.3 / GIESEN W15"
+            },
+            {
+              "label": "블렌드 구성",
+              "value": "Kenya New Joma ACT Auction SL34, SL28, Ruiru 11, Batian Fully Washed 65% / Ethiopia Alo Bensa Faficho 74158 Natural 35%"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 3
+            },
+            {
+              "label": "발효도",
+              "value": 3
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 21000
+            }
+          ],
+          "openDate": "2026-12-04",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-12-02T11:04:05+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": ""
+        },
+        {
+          "id": "1148-bcd5052c6",
+          "name": "크리스마스 블렌드: 올해를 마무리하기 좋은 방법 (언스페셜티 블렌드)",
+          "originalName": "[12.7 오픈] 크리스마스 블렌드: 올해를 마무리하기 좋은 방법 (언스페셜티 블렌드)",
+          "nameEnglish": "Christmas Blend: A Good Way To End The Year",
+          "category": "unspecialty blend",
+          "origin": "",
+          "region": "",
+          "variety": "",
+          "process": "",
+          "roast": "",
+          "flavors": [
+            "장미",
+            "오렌지",
+            "시나몬",
+            "초콜릿"
+          ],
+          "flavorColors": [
+            "#b5562a",
+            "#ff9e00",
+            "#e374a6"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "EXOTIC"
+            },
+            {
+              "label": "컵 노트",
+              "value": "장미, 오렌지, 시나몬, 초콜릿"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #102.8 / GIESEN W15"
+            },
+            {
+              "label": "블렌드 구성",
+              "value": "Ethiopia Kallato Ture Waji Laayyoo 74110, 74112 Natural 50% / Ethiopia Alo Tamiru Tadesse 74158 Mosto Anaerobic Natural 30% / Costa Rica Hacienda Copey Don Kazu #48 Red Catuai Anaerobic Natural 20%"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 4
+            },
+            {
+              "label": "발효도",
+              "value": 4
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 23000
+            }
+          ],
+          "openDate": "2026-12-07",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-03T16:07:51+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": ""
+        },
+        {
+          "id": "1148-bcae32639",
+          "name": "산토네그로 (하우스 블렌드)",
+          "originalName": "산토네그로 (하우스 블렌드)",
+          "nameEnglish": "Santo Negro Blend",
+          "category": "blend",
+          "origin": "",
+          "region": "",
+          "variety": "",
+          "process": "",
+          "roast": "",
+          "flavors": [
+            "코코아",
+            "마카다미아",
+            "깊은 캐러멜",
+            "깨끗한",
+            "긴 여운"
+          ],
+          "flavorColors": [
+            "#4a271e",
+            "#935f23",
+            "#a86b1e"
+          ],
+          "specs": [
+            {
+              "label": "컵 노트",
+              "value": "코코아, 마카다미아, 깊은 캐러멜, 깨끗한, 긴 여운"
+            },
+            {
+              "label": "로스팅",
+              "value": "Dark #75 / GIESEN W15"
+            },
+            {
+              "label": "블렌드 구성",
+              "value": "Brazil Cerrado Fine Cup Natural 35% / Uganda Impala Natural 35% / India Mysore Nuggets Extra Bold Washed 30%"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 1
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "200g",
+              "price": 10000
+            },
+            {
+              "label": "500g",
+              "price": 20000
+            },
+            {
+              "label": "1kg",
+              "price": 34000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-11-30T16:45:38+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": ""
+        },
+        {
+          "id": "1148-b8cd6b475",
+          "name": "누베그리스 (하우스 블렌드)",
+          "originalName": "누베그리스 (하우스 블렌드)",
+          "nameEnglish": "Nube Gris Blend",
+          "category": "blend",
+          "origin": "",
+          "region": "",
+          "variety": "",
+          "process": "",
+          "roast": "",
+          "flavors": [
+            "아몬드 초콜릿",
+            "오렌지",
+            "부드러운"
+          ],
+          "flavorColors": [
+            "#e07b00",
+            "#6b2920",
+            "#c4877a"
+          ],
+          "specs": [
+            {
+              "label": "컵 노트",
+              "value": "아몬드 초콜릿, 오렌지, 부드러운"
+            },
+            {
+              "label": "로스팅",
+              "value": "Medium Dark #80 / GIESEN W15"
+            },
+            {
+              "label": "블렌드 구성",
+              "value": "Brazil Das Almas Specialty Pulped Natural 30% / Uganda Impala Natural 30% / Colombia La Plata Washed 20% / Guatemala El Socorro Red Catuai Washed 20%"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 2
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 2
+            }
+          ],
+          "prices": [
+            {
+              "label": "200g",
+              "price": 11500
+            },
+            {
+              "label": "500g",
+              "price": 23000
+            },
+            {
+              "label": "1kg",
+              "price": 38000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-11-28T01:07:34+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": ""
+        },
+        {
+          "id": "1148-b6d3424a9",
+          "name": "카라멜로 (하우스 블렌드)",
+          "originalName": "카라멜로 (하우스 블렌드)",
+          "nameEnglish": "Caramelo Blend",
+          "category": "blend",
+          "origin": "",
+          "region": "",
+          "variety": "",
+          "process": "",
+          "roast": "",
+          "flavors": [
+            "베리 스윗",
+            "딸기 초콜릿",
+            "히비스커스 티",
+            "요거트",
+            "자두 사탕"
+          ],
+          "flavorColors": [
+            "#84558e",
+            "#dd2d4a",
+            "#fb6f92"
+          ],
+          "specs": [
+            {
+              "label": "컵 노트",
+              "value": "베리 스윗, 딸기 초콜릿, 히비스커스 티, 요거트, 자두 사탕"
+            },
+            {
+              "label": "로스팅",
+              "value": "Medium Light #97 / GIESEN W15"
+            },
+            {
+              "label": "블렌드 구성",
+              "value": "Ethiopia Keramo Santawene Natural 40% / Ethiopia Nensebo Chefehadesa Natural 40% / Ethiopia Nordic Approach Chelchele Washed 20%"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 3
+            }
+          ],
+          "prices": [
+            {
+              "label": "200g",
+              "price": 13000
+            },
+            {
+              "label": "500g",
+              "price": 26000
+            },
+            {
+              "label": "1kg",
+              "price": 44000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-11-28T01:07:41+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": ""
+        },
+        {
+          "id": "1148-b7de4e95",
+          "name": "클라리멘토 디카페인 (하우스 블렌드)",
+          "originalName": "클라리멘토 디카페인 (하우스 블렌드)",
+          "nameEnglish": "CLARIMENTO Decaffeinated",
+          "category": "blend",
+          "origin": "",
+          "region": "",
+          "variety": "",
+          "process": "",
+          "roast": "",
+          "flavors": [
+            "카카오 닙스",
+            "조청",
+            "꿀",
+            "깨끗한",
+            "말린 과일",
+            "누룽지 사탕"
+          ],
+          "flavorColors": [
+            "#7a4a22",
+            "#7b3f2a",
+            "#f47d29"
+          ],
+          "specs": [
+            {
+              "label": "컵 노트",
+              "value": "카카오 닙스, 조청, 꿀, 깨끗한, 말린 과일, 누룽지 사탕"
+            },
+            {
+              "label": "로스팅",
+              "value": "Medium Dark #74 / GIESEN W15"
+            },
+            {
+              "label": "구성",
+              "value": "Colombia Sugar Cane EA Decaffeinated 100%"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 1
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "200g",
+              "price": 13000
+            },
+            {
+              "label": "500g",
+              "price": 26000
+            },
+            {
+              "label": "1kg",
+              "price": 43000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-12-01T00:10:22+09:00",
+          "decaf": true,
+          "darkRoast": false,
+          "summary": ""
+        },
+        {
+          "id": "1148-267",
+          "name": "#267 과테말라 핀카 로즈마 시드라 워시드",
+          "originalName": "#267 과테말라 핀카 로즈마 시드라 워시드",
+          "nameEnglish": "Guatemala Finca Rosma Sidra Washed",
+          "category": "single origin",
+          "origin": "Guatemala",
+          "region": "Huehuetenango",
+          "variety": "Sidra",
+          "process": "Washed",
+          "roast": "",
+          "flavors": [
+            "플로럴",
+            "살구",
+            "티라이크"
+          ],
+          "flavorColors": [
+            "#ad657c",
+            "#ee4c8e",
+            "#fec89a"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "COZY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "플로럴, 살구, 티라이크"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #92 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Guatemala"
+            },
+            {
+              "label": "지역",
+              "value": "Huehuetenango"
+            },
+            {
+              "label": "농장",
+              "value": "Finca Rosma"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Fredy Morales"
+            },
+            {
+              "label": "고도",
+              "value": "1,750m"
+            },
+            {
+              "label": "품종",
+              "value": "Sidra"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Washed"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "60g",
+              "price": 13000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-11-30T18:20:15+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Guatemala · Sidra · Washed"
+        },
+        {
+          "id": "1148-304",
+          "name": "#304 온두라스 부에나 비스타 파라이네마 풀리 워시드",
+          "originalName": "#304 온두라스 부에나 비스타 파라이네마 풀리 워시드",
+          "nameEnglish": "Honduras Buena Vista Parainema Fully Washed",
+          "category": "single origin",
+          "origin": "Honduras",
+          "region": "Cerro Bijao, Trojes, El Paraíso",
+          "variety": "Parainema",
+          "process": "Fully Washed",
+          "roast": "",
+          "flavors": [
+            "크랜베리",
+            "복숭아",
+            "콘시럽"
+          ],
+          "flavorColors": [
+            "#dd2d4a",
+            "#ffb4a2",
+            "#e8c86a"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "COZY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "크랜베리, 복숭아, 콘시럽"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #99.4 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Honduras"
+            },
+            {
+              "label": "지역",
+              "value": "Cerro Bijao, Trojes, El Paraíso"
+            },
+            {
+              "label": "농장",
+              "value": "Buena Vista"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Augusto Beltran"
+            },
+            {
+              "label": "고도",
+              "value": "1,050m"
+            },
+            {
+              "label": "품종",
+              "value": "Parainema"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Fully Washed"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 14000
+            },
+            {
+              "label": "500g",
+              "price": 42000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-11-30T18:20:15+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Honduras · Parainema · Fully Washed"
+        },
+        {
+          "id": "1148-250",
+          "name": "#250 에티오피아 구지 함벨라 와테 에얼룸 워시드",
+          "originalName": "#250 에티오피아 구지 함벨라 와테 에얼룸 워시드",
+          "nameEnglish": "Ethiopia Guji Hambella Wate Heirloom Washed",
+          "category": "single origin",
+          "origin": "Ethiopia",
+          "region": "Hambella, Guji, Oromia",
+          "variety": "Heirloom",
+          "process": "Washed",
+          "roast": "",
+          "flavors": [
+            "화이트 플로럴",
+            "망고",
+            "복숭아"
+          ],
+          "flavorColors": [
+            "#ffb4a2",
+            "#ffb703",
+            "#fdfcdc"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "COZY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "화이트 플로럴, 망고, 복숭아"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #110.7 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Ethiopia"
+            },
+            {
+              "label": "지역",
+              "value": "Hambella, Guji, Oromia"
+            },
+            {
+              "label": "가공소(스테이션)",
+              "value": "Wate Washing Station"
+            },
+            {
+              "label": "고도",
+              "value": "2,350m"
+            },
+            {
+              "label": "품종",
+              "value": "Heirloom"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Washed"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 15500
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-12-01T19:39:14+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Ethiopia · Heirloom · Washed"
+        },
+        {
+          "id": "1148-307",
+          "name": "#307 에티오피아 벤사 스몰 프로듀서 74110 74112 내추럴 마운틴 워터 디카페인",
+          "originalName": "#307 에티오피아 벤사 스몰 프로듀서 74110 74112 내추럴 마운틴 워터 디카페인",
+          "nameEnglish": "Ethiopia Bensa Small Producer 74110, 74112 Natural Mountain Water Decaffeinated",
+          "category": "single origin",
+          "origin": "Ethiopia",
+          "region": "Bensa, Sidama",
+          "variety": "74110, 74112",
+          "process": "Natural, Mountain Water Decaffeinated",
+          "roast": "",
+          "flavors": [
+            "블루베리 콩포트",
+            "말린 대추",
+            "당밀"
+          ],
+          "flavorColors": [
+            "#6e3b1a",
+            "#8b2a20",
+            "#6247aa"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "COZY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "블루베리 콩포트, 말린 대추, 당밀"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #96 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Ethiopia"
+            },
+            {
+              "label": "지역",
+              "value": "Bensa, Sidama"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Bekele Belaycho, Tadesse Yonke, Nigusse Nare"
+            },
+            {
+              "label": "고도",
+              "value": "2,200~2,400m"
+            },
+            {
+              "label": "품종",
+              "value": "74110, 74112"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Natural, Mountain Water Decaffeinated"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 16000
+            },
+            {
+              "label": "500g",
+              "price": 48000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-12-01T00:18:02+09:00",
+          "decaf": true,
+          "darkRoast": false,
+          "summary": "Ethiopia · 74110, 74112 · Natural, Mountain Water Decaffeinated"
+        },
+        {
+          "id": "1148-308",
+          "name": "#308 에티오피아 투레 와지 라요 74110 74112 내추럴",
+          "originalName": "#308 에티오피아 투레 와지 라요 74110 74112 내추럴",
+          "nameEnglish": "Ethiopia Ture Waji Laayyoo 74110, 74112 Natural",
+          "category": "single origin",
+          "origin": "Ethiopia",
+          "region": "Uraga, Guji, Oromia",
+          "variety": "74110, 74112",
+          "process": "Natural",
+          "roast": "",
+          "flavors": [
+            "블루베리 소다",
+            "황도",
+            "퍼퓸라이크"
+          ],
+          "flavorColors": [
+            "#ee4c8e",
+            "#fbc97a",
+            "#6247aa"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "JUICY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "블루베리 소다, 황도, 퍼퓸라이크"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #107 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Ethiopia"
+            },
+            {
+              "label": "지역",
+              "value": "Uraga, Guji, Oromia"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Ture Waji"
+            },
+            {
+              "label": "랏(상품 단위)",
+              "value": "Laayyoo"
+            },
+            {
+              "label": "고도",
+              "value": "2,350m"
+            },
+            {
+              "label": "품종",
+              "value": "74110, 74112"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Natural"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 3
+            },
+            {
+              "label": "발효도",
+              "value": 2
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 17000
+            },
+            {
+              "label": "500g",
+              "price": 53000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-12-02T11:04:05+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Ethiopia · 74110, 74112 · Natural"
+        },
+        {
+          "id": "1148-262",
+          "name": "#262 케냐 뉴 조마 SL28 SL34 Ruiru 11 Batian 풀리 워시드 (ACT Auction Lot)",
+          "originalName": "#262 케냐 뉴 조마 SL28 SL34 Ruiru 11 Batian 풀리 워시드 (ACT Auction Lot)",
+          "nameEnglish": "Kenya New Joma SL28, SL34, Ruiru 11, Batian Fully Washed (ACT Auction Lot)",
+          "category": "single origin",
+          "origin": "Kenya",
+          "region": "Lari, Kiambu",
+          "variety": "SL34, SL28, Ruiru 11, Batian",
+          "process": "Fully Washed",
+          "roast": "",
+          "flavors": [
+            "오렌지 주스",
+            "사과",
+            "블랙커런트",
+            "메이플 시럽"
+          ],
+          "flavorColors": [
+            "#d85e26",
+            "#5b2c5e",
+            "#ff9e00"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "JUICY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "오렌지 주스, 사과, 블랙커런트, 메이플 시럽"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #96 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Kenya"
+            },
+            {
+              "label": "지역",
+              "value": "Lari, Kiambu"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Elijah Joma / Joseph Gacema Elijah"
+            },
+            {
+              "label": "고도",
+              "value": "1,911m"
+            },
+            {
+              "label": "품종",
+              "value": "SL34, SL28, Ruiru 11, Batian"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Fully Washed"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 3
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 17000
+            },
+            {
+              "label": "500g",
+              "price": 51000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-11-30T23:41:17+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Kenya · SL34, SL28, Ruiru 11, Batian · Fully Washed"
+        },
+        {
+          "id": "1148-289",
+          "name": "#289 파나마 코토와 라스 브루하스 차키라 내추럴",
+          "originalName": "#289 파나마 코토와 라스 브루하스 차키라 내추럴",
+          "nameEnglish": "Panama Kotowa Las Brujas Chakira Natural",
+          "category": "single origin",
+          "origin": "Panama",
+          "region": "Boquete, Chiriquí",
+          "variety": "Chakira",
+          "process": "Natural",
+          "roast": "",
+          "flavors": [
+            "라벤더",
+            "오렌지 초콜릿",
+            "구아바 젤리"
+          ],
+          "flavorColors": [
+            "#d97e90",
+            "#c38622",
+            "#b9a1c6"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "EXOTIC"
+            },
+            {
+              "label": "컵 노트",
+              "value": "라벤더, 오렌지 초콜릿, 구아바 젤리"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #106 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Panama"
+            },
+            {
+              "label": "지역",
+              "value": "Boquete, Chiriquí"
+            },
+            {
+              "label": "농장",
+              "value": "Kotowa, Las Brujas"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Ricardo Koyner"
+            },
+            {
+              "label": "고도",
+              "value": "1,750m"
+            },
+            {
+              "label": "품종",
+              "value": "Chakira"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Natural"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 3
+            }
+          ],
+          "prices": [
+            {
+              "label": "60g",
+              "price": 20000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-11-30T18:20:15+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Panama · Chakira · Natural"
+        },
+        {
+          "id": "1148-261",
+          "name": "#261 에티오피아 타미루 무라고 듀메 74158 제로 퍼먼테이션 워시드",
+          "originalName": "#261 에티오피아 타미루 무라고 듀메 74158 제로 퍼먼테이션 워시드",
+          "nameEnglish": "Ethiopia Tamiru Murago Dume 74158 Zero Fermentation Washed",
+          "category": "single origin",
+          "origin": "Ethiopia",
+          "region": "Murago, Bensa, Sidama",
+          "variety": "74158",
+          "process": "Zero Fermentation Washed",
+          "roast": "",
+          "flavors": [
+            "베르가못",
+            "청포도 캔디",
+            "블랙티"
+          ],
+          "flavorColors": [
+            "#ad657c",
+            "#e3dc6b",
+            "#ece2c4"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "BLOOM"
+            },
+            {
+              "label": "컵 노트",
+              "value": "베르가못, 청포도 캔디, 블랙티"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #94 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Ethiopia"
+            },
+            {
+              "label": "지역",
+              "value": "Murago, Bensa, Sidama"
+            },
+            {
+              "label": "가공소(스테이션)",
+              "value": "Safo Main Station"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Tamiru Tadesse"
+            },
+            {
+              "label": "고도",
+              "value": "2,380~2,500m"
+            },
+            {
+              "label": "품종",
+              "value": "74158"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Zero Fermentation Washed"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 20000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "sold-out",
+          "sourceUpdatedAt": "2026-12-01T09:37:37+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Ethiopia · 74158 · Zero Fermentation Washed"
+        },
+        {
+          "id": "1148-284",
+          "name": "#284 에티오피아 바샤 베켈레 마타란초 74158 내추럴",
+          "originalName": "#284 에티오피아 바샤 베켈레 마타란초 74158 내추럴",
+          "nameEnglish": "Ethiopia Basha Bekele Matarancho 74158 Natural",
+          "category": "single origin",
+          "origin": "Ethiopia",
+          "region": "Gonjobe, Bensa, Sidama",
+          "variety": "74158",
+          "process": "Natural",
+          "roast": "",
+          "flavors": [
+            "레드베리",
+            "복숭아",
+            "포도 주스"
+          ],
+          "flavorColors": [
+            "#ffb4a2",
+            "#bfa0db",
+            "#d81f26"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "JUICY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "레드베리, 복숭아, 포도 주스"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #105 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Ethiopia"
+            },
+            {
+              "label": "지역",
+              "value": "Gonjobe, Bensa, Sidama"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Basha Bekele"
+            },
+            {
+              "label": "랏(상품 단위)",
+              "value": "Matarancho"
+            },
+            {
+              "label": "고도",
+              "value": "2,500m"
+            },
+            {
+              "label": "품종",
+              "value": "74158"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Natural"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 3
+            },
+            {
+              "label": "발효도",
+              "value": 2
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 25000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "sold-out",
+          "sourceUpdatedAt": "2026-11-30T18:20:15+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Ethiopia · 74158 · Natural"
+        },
+        {
+          "id": "1148-283",
+          "name": "#283 에티오피아 알로 74158 제로 퍼먼테이션 메커니컬 워시드 스카이 프로젝트: ZW",
+          "originalName": "#283 에티오피아 알로 74158 제로 퍼먼테이션 메커니컬 워시드 스카이 프로젝트: ZW",
+          "nameEnglish": "Ethiopia Alo 74158 Zero Fermentation Mechanical Washed Sky Project: ZW",
+          "category": "single origin",
+          "origin": "Ethiopia",
+          "region": "Alo, Bensa, Sidama",
+          "variety": "74158",
+          "process": "Zero Fermentation Mechanical Washed",
+          "roast": "",
+          "flavors": [
+            "화이트 플로럴",
+            "리치",
+            "천도복숭아"
+          ],
+          "flavorColors": [
+            "#f27f51",
+            "#fdfcdc",
+            "#ffe5ec"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "JUICY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "화이트 플로럴, 리치, 천도복숭아"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #96 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Ethiopia"
+            },
+            {
+              "label": "지역",
+              "value": "Alo, Bensa, Sidama"
+            },
+            {
+              "label": "농장",
+              "value": "Alo Coffee"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Tamiru Tadesse"
+            },
+            {
+              "label": "랏(상품 단위)",
+              "value": "Sky Project: ZW"
+            },
+            {
+              "label": "고도",
+              "value": "2,450m"
+            },
+            {
+              "label": "품종",
+              "value": "74158"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Zero Fermentation Mechanical Washed"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 31000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "sold-out",
+          "sourceUpdatedAt": "2026-11-30T18:20:15+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Ethiopia · 74158 · Zero Fermentation Mechanical Washed"
+        },
+        {
+          "id": "1148-291",
+          "name": "#291 파나마 호르케타 테누에 게이샤 워시드",
+          "originalName": "#291 파나마 호르케타 테누에 게이샤 워시드",
+          "nameEnglish": "Panama Horqueta TENUE Geisha Washed",
+          "category": "single origin",
+          "origin": "Panama",
+          "region": "Horqueta, Boquete, Chiriquí",
+          "variety": "Geisha",
+          "process": "Traditional Washed",
+          "roast": "",
+          "flavors": [
+            "베르가못",
+            "백도",
+            "오렌지 시럽"
+          ],
+          "flavorColors": [
+            "#ff9e00",
+            "#fcd5ce",
+            "#e3dc6b"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "BLOOM"
+            },
+            {
+              "label": "컵 노트",
+              "value": "베르가못, 백도, 오렌지 시럽"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #103 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Panama"
+            },
+            {
+              "label": "지역",
+              "value": "Horqueta, Boquete, Chiriquí"
+            },
+            {
+              "label": "농장",
+              "value": "TENUE"
+            },
+            {
+              "label": "고도",
+              "value": "1,500~1,700m"
+            },
+            {
+              "label": "품종",
+              "value": "Geisha"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Traditional Washed"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 1
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 31000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "sold-out",
+          "sourceUpdatedAt": "2026-12-04T02:13:44+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Panama · Geisha · Traditional Washed"
+        },
+        {
+          "id": "1148-264",
+          "name": "#264 코스타리카 볼칸 아술 마르세예사 내추럴",
+          "originalName": "[12.7 오픈] #264 코스타리카 볼칸 아술 마르세예사 내추럴",
+          "nameEnglish": "Costa Rica Volcan Azul Marsellesa Natural",
+          "category": "single origin",
+          "origin": "Costa Rica",
+          "region": "West Valley",
+          "variety": "Marsellesa",
+          "process": "Natural",
+          "roast": "",
+          "flavors": [
+            "오렌지 캔디",
+            "말린 사과",
+            "브라운 슈거"
+          ],
+          "flavorColors": [
+            "#a0612b",
+            "#c0392b",
+            "#ff9e00"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "COZY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "오렌지 캔디, 말린 사과, 브라운 슈거"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #110 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Costa Rica"
+            },
+            {
+              "label": "지역",
+              "value": "West Valley"
+            },
+            {
+              "label": "농장",
+              "value": "Volcan Azul"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Alejo Castro Kahle"
+            },
+            {
+              "label": "고도",
+              "value": "1,500m"
+            },
+            {
+              "label": "품종",
+              "value": "Marsellesa"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Natural"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 2
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 14000
+            },
+            {
+              "label": "500g",
+              "price": 42000
+            }
+          ],
+          "openDate": "2026-12-07",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:04:05+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Costa Rica · Marsellesa · Natural"
+        },
+        {
+          "id": "1148-265",
+          "name": "#265 에티오피아 노르딕 어프로치 단체 에얼룸 내추럴",
+          "originalName": "[12.7 오픈] #265 에티오피아 노르딕 어프로치 단체 에얼룸 내추럴",
+          "nameEnglish": "Ethiopia Nordic Approach Danche Heirloom Natural",
+          "category": "single origin",
+          "origin": "Ethiopia",
+          "region": "Chelbesa, Gedeo",
+          "variety": "Heirloom",
+          "process": "Natural",
+          "roast": "",
+          "flavors": [
+            "장미잼",
+            "믹스 베리",
+            "말린 복숭아"
+          ],
+          "flavorColors": [
+            "#dd2d4a",
+            "#ffb4a2",
+            "#e374a6"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "JUICY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "장미잼, 믹스 베리, 말린 복숭아"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #105 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Ethiopia"
+            },
+            {
+              "label": "지역",
+              "value": "Chelbesa, Gedeo"
+            },
+            {
+              "label": "가공소(스테이션)",
+              "value": "Danche"
+            },
+            {
+              "label": "고도",
+              "value": "2,000~2,300m"
+            },
+            {
+              "label": "품종",
+              "value": "Heirloom"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Natural"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 3
+            },
+            {
+              "label": "발효도",
+              "value": 2
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 15000
+            },
+            {
+              "label": "500g",
+              "price": 45000
+            }
+          ],
+          "openDate": "2026-12-07",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:04:05+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Ethiopia · Heirloom · Natural"
+        },
+        {
+          "id": "1148-288",
+          "name": "#288 온두라스 라스 보티하스 파카마라 워시드",
+          "originalName": "[12.7 오픈] #288 온두라스 라스 보티하스 파카마라 워시드",
+          "nameEnglish": "Honduras Las Botijas Pacamara Washed",
+          "category": "single origin",
+          "origin": "Honduras",
+          "region": "Las Botijas, Villa San Antonio, Comayagua",
+          "variety": "Pacamara",
+          "process": "Washed",
+          "roast": "",
+          "flavors": [
+            "파인애플 주스",
+            "리치",
+            "망고"
+          ],
+          "flavorColors": [
+            "#ffba08",
+            "#ffe5ec",
+            "#f99d1c"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "JUICY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "파인애플 주스, 리치, 망고"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #106 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Honduras"
+            },
+            {
+              "label": "지역",
+              "value": "Las Botijas, Villa San Antonio, Comayagua"
+            },
+            {
+              "label": "농장",
+              "value": "Las Botijas"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "José Abel Girón Durón"
+            },
+            {
+              "label": "고도",
+              "value": "1,650m"
+            },
+            {
+              "label": "품종",
+              "value": "Pacamara"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Washed"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 3
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 15000
+            },
+            {
+              "label": "500g",
+              "price": 45000
+            }
+          ],
+          "openDate": "2026-12-07",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:04:05+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Honduras · Pacamara · Washed"
+        },
+        {
+          "id": "1148-270",
+          "name": "#270 케냐 노르딕 어프로치 루에라 Ruiru 11 SL28 K7 Batian AB 워시드",
+          "originalName": "[12.7 오픈] #270 케냐 노르딕 어프로치 루에라 Ruiru 11 SL28 K7 Batian AB 워시드",
+          "nameEnglish": "Kenya Nordic Approach Ruera Ruiru 11, SL28, K7, Batian AB Washed",
+          "category": "single origin",
+          "origin": "Kenya",
+          "region": "Kiambu",
+          "variety": "Ruiru 11, SL28, K7, Batian",
+          "process": "Washed",
+          "roast": "",
+          "flavors": [
+            "화이트 플로럴",
+            "시트러스",
+            "아카시아꿀"
+          ],
+          "flavorColors": [
+            "#fdb812",
+            "#f15b61",
+            "#fff3c4"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "BLOOM"
+            },
+            {
+              "label": "컵 노트",
+              "value": "화이트 플로럴, 시트러스, 아카시아꿀"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #100 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Kenya"
+            },
+            {
+              "label": "지역",
+              "value": "Kiambu"
+            },
+            {
+              "label": "농장",
+              "value": "Ruera Estate"
+            },
+            {
+              "label": "고도",
+              "value": "1,600m"
+            },
+            {
+              "label": "품종",
+              "value": "Ruiru 11, SL28, K7, Batian"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Washed"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 15000
+            }
+          ],
+          "openDate": "2026-12-07",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Kenya · Ruiru 11, SL28, K7, Batian · Washed"
+        },
+        {
+          "id": "1148-305",
+          "name": "#305 코스타리카 볼칸 아술 SL28 워시드",
+          "originalName": "[12.7 오픈] #305 코스타리카 볼칸 아술 SL28 워시드",
+          "nameEnglish": "Costa Rica Volcan Azul SL28 Washed",
+          "category": "single origin",
+          "origin": "Costa Rica",
+          "region": "West Valley",
+          "variety": "SL28",
+          "process": "Washed",
+          "roast": "",
+          "flavors": [
+            "라임필",
+            "청포도",
+            "청사과",
+            "자스민 애프터"
+          ],
+          "flavorColors": [
+            "#99d98c",
+            "#d9ed92",
+            "#90c155"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "COZY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "라임필, 청포도, 청사과, 자스민 애프터"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #101 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Costa Rica"
+            },
+            {
+              "label": "지역",
+              "value": "West Valley"
+            },
+            {
+              "label": "농장",
+              "value": "Volcan Azul"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Alejo Castro Kahle"
+            },
+            {
+              "label": "고도",
+              "value": "1,500m"
+            },
+            {
+              "label": "품종",
+              "value": "SL28"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Washed"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 2
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 18000
+            }
+          ],
+          "openDate": "2026-12-07",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Costa Rica · SL28 · Washed"
+        },
+        {
+          "id": "1148-285",
+          "name": "#285 케냐 넬리자 에스테이트 SL34 애너로빅 내추럴 (ACT Auction Lot)",
+          "originalName": "[12.7 오픈] #285 케냐 넬리자 에스테이트 SL34 애너로빅 내추럴 (ACT Auction Lot)",
+          "nameEnglish": "Kenya Neliza Estate SL34 Anaerobic Natural (ACT Auction Lot)",
+          "category": "single origin",
+          "origin": "Kenya",
+          "region": "Nyeri",
+          "variety": "SL34",
+          "process": "Anaerobic Natural",
+          "roast": "",
+          "flavors": [
+            "포도",
+            "블루베리",
+            "피칸",
+            "길게 지속되는 단맛"
+          ],
+          "flavorColors": [
+            "#c08552",
+            "#6247aa",
+            "#bfa0db"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "JUICY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "포도, 블루베리, 피칸, 길게 지속되는 단맛"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #110 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Kenya"
+            },
+            {
+              "label": "지역",
+              "value": "Nyeri"
+            },
+            {
+              "label": "농장",
+              "value": "Neliza Estate"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Elizabeth"
+            },
+            {
+              "label": "랏(상품 단위)",
+              "value": "ACT Kenya 2026 Lot"
+            },
+            {
+              "label": "고도",
+              "value": "1,800m"
+            },
+            {
+              "label": "품종",
+              "value": "SL34"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Anaerobic Natural"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 3
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 21000
+            }
+          ],
+          "openDate": "2026-12-07",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Kenya · SL34 · Anaerobic Natural"
+        },
+        {
+          "id": "1148-309",
+          "name": "#309 멕시코 엘 쿠에르보 게이샤 내추럴",
+          "originalName": "[12.7 오픈] #309 멕시코 엘 쿠에르보 게이샤 내추럴",
+          "nameEnglish": "Mexico El Cuervo Geisha Natural",
+          "category": "single origin",
+          "origin": "Mexico",
+          "region": "Ocozocoautla, Chiapas",
+          "variety": "Geisha",
+          "process": "Natural",
+          "roast": "",
+          "flavors": [
+            "딸기 콤부차",
+            "오렌지 블라썸",
+            "자몽"
+          ],
+          "flavorColors": [
+            "#d4575c",
+            "#efe1a7",
+            "#e06684"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "EXOTIC"
+            },
+            {
+              "label": "컵 노트",
+              "value": "딸기 콤부차, 오렌지 블라썸, 자몽"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #104.5 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Mexico"
+            },
+            {
+              "label": "지역",
+              "value": "Ocozocoautla, Chiapas"
+            },
+            {
+              "label": "농장",
+              "value": "El Cuervo"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Silvia Herrera"
+            },
+            {
+              "label": "고도",
+              "value": "1,700m"
+            },
+            {
+              "label": "품종",
+              "value": "Geisha"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Natural"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 3
+            },
+            {
+              "label": "발효도",
+              "value": 4
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 22500
+            }
+          ],
+          "openDate": "2026-12-07",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Mexico · Geisha · Natural"
+        },
+        {
+          "id": "1148-281",
+          "name": "#281 코스타리카 산타 테레사 2000 라 붐바 1-M 티피카 레드 허니",
+          "originalName": "[12.7 오픈] #281 코스타리카 산타 테레사 2000 라 붐바 1-M 티피카 레드 허니",
+          "nameEnglish": "Costa Rica Santa Teresa 2000 La Bomba 1-M Typica Red Honey",
+          "category": "single origin",
+          "origin": "Costa Rica",
+          "region": "Santa Maria de Dota",
+          "variety": "Typica",
+          "process": "Red Honey",
+          "roast": "",
+          "flavors": [
+            "자스민",
+            "체리",
+            "포도 주스"
+          ],
+          "flavorColors": [
+            "#e8d9a0",
+            "#e61457",
+            "#bfa0db"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "JUICY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "자스민, 체리, 포도 주스"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #106.6 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Costa Rica"
+            },
+            {
+              "label": "지역",
+              "value": "Santa Maria de Dota"
+            },
+            {
+              "label": "농장",
+              "value": "La Bomba"
+            },
+            {
+              "label": "가공소(스테이션)",
+              "value": "Santa Teresa 2000"
+            },
+            {
+              "label": "랏(구획 구분)",
+              "value": "1-M"
+            },
+            {
+              "label": "고도",
+              "value": "1,800m"
+            },
+            {
+              "label": "품종",
+              "value": "Typica"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Red Honey"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 2
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 24000
+            }
+          ],
+          "openDate": "2026-12-07",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:06:25+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Costa Rica · Typica · Red Honey"
+        },
+        {
+          "id": "1148-286",
+          "name": "#286 코스타리카 라 라데라 엠마 SL28 화이트 허니",
+          "originalName": "[12.14 오픈] #286 코스타리카 라 라데라 엠마 SL28 화이트 허니",
+          "nameEnglish": "Costa Rica La Ladera Emma SL28 White Honey",
+          "category": "single origin",
+          "origin": "Costa Rica",
+          "region": "West Valley",
+          "variety": "SL28",
+          "process": "White Honey",
+          "roast": "",
+          "flavors": [
+            "레드커런트",
+            "사과 캔디",
+            "슈거케인"
+          ],
+          "flavorColors": [
+            "#efe3b8",
+            "#d64541",
+            "#c9184a"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "COZY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "레드커런트, 사과 캔디, 슈거케인"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #105 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Costa Rica"
+            },
+            {
+              "label": "지역",
+              "value": "West Valley"
+            },
+            {
+              "label": "농장",
+              "value": "La Ladera Emma"
+            },
+            {
+              "label": "가공소(스테이션)",
+              "value": "Sumava de Lourdes"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Jennifer Castro Barquero"
+            },
+            {
+              "label": "고도",
+              "value": "1,665m"
+            },
+            {
+              "label": "품종",
+              "value": "SL28"
+            },
+            {
+              "label": "가공 방식",
+              "value": "White Honey"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 1
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 17000
+            }
+          ],
+          "openDate": "2026-12-14",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Costa Rica · SL28 · White Honey"
+        },
+        {
+          "id": "1148-268",
+          "name": "#268 온두라스 엘 푸엔테 엘 세퀸 바티안 워시드 108L",
+          "originalName": "[12.14 오픈] #268 온두라스 엘 푸엔테 엘 세퀸 바티안 워시드 108L",
+          "nameEnglish": "Honduras El Puente El Sequin Batian Washed 108L",
+          "category": "single origin",
+          "origin": "Honduras",
+          "region": "Santiago, Santa Ana, La Paz",
+          "variety": "Batian",
+          "process": "Washed",
+          "roast": "",
+          "flavors": [
+            "붉은 과일",
+            "시트러스",
+            "단호박 단맛"
+          ],
+          "flavorColors": [
+            "#dd2d4a",
+            "#f4a259",
+            "#fdb812"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "COZY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "붉은 과일, 시트러스, 단호박 단맛"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #102 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Honduras"
+            },
+            {
+              "label": "지역",
+              "value": "Santiago, Santa Ana, La Paz"
+            },
+            {
+              "label": "농장",
+              "value": "El Puente, El Sequin"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Marysabel Caballero, Moisés Herrera"
+            },
+            {
+              "label": "랏(상품 단위)",
+              "value": "108L"
+            },
+            {
+              "label": "고도",
+              "value": "1,750m"
+            },
+            {
+              "label": "품종",
+              "value": "Batian"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Washed"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 18000
+            }
+          ],
+          "openDate": "2026-12-14",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Honduras · Batian · Washed"
+        },
+        {
+          "id": "1148-271",
+          "name": "#271 에티오피아 부쿠 사이사 74110 74112 피베리 내추럴",
+          "originalName": "[12.14 오픈] #271 에티오피아 부쿠 사이사 74110 74112 피베리 내추럴",
+          "nameEnglish": "Ethiopia Buku Sayisa 74110, 74112 Peaberry Natural",
+          "category": "single origin",
+          "origin": "Ethiopia",
+          "region": "Buku, Hambela Wamena, West Guji",
+          "variety": "74110, 74112 Peaberry",
+          "process": "Natural",
+          "roast": "",
+          "flavors": [
+            "라즈베리 버블껌",
+            "애플망고",
+            "달콤한 허브 여운"
+          ],
+          "flavorColors": [
+            "#adc178",
+            "#ffba08",
+            "#e0115f"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "EXOTIC"
+            },
+            {
+              "label": "컵 노트",
+              "value": "라즈베리 버블껌, 애플망고, 달콤한 허브 여운"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #96 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Ethiopia"
+            },
+            {
+              "label": "지역",
+              "value": "Buku, Hambela Wamena, West Guji"
+            },
+            {
+              "label": "가공소(스테이션)",
+              "value": "Buku Sayisa Station"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Yednekachew Seleshi"
+            },
+            {
+              "label": "고도",
+              "value": "2,400m"
+            },
+            {
+              "label": "품종",
+              "value": "74110, 74112 Peaberry"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Natural"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 3
+            },
+            {
+              "label": "발효도",
+              "value": 3
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 19000
+            }
+          ],
+          "openDate": "2026-12-14",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Ethiopia · 74110, 74112 Peaberry · Natural"
+        },
+        {
+          "id": "1148-302",
+          "name": "#302 에콰도르 트라이업 융기야 시드라 워시드",
+          "originalName": "[12.14 오픈] #302 에콰도르 트라이업 융기야 시드라 워시드",
+          "nameEnglish": "Ecuador Tri-Up Yunguilla Sidra Washed",
+          "category": "single origin",
+          "origin": "Ecuador",
+          "region": "Yunguilla, Azuay",
+          "variety": "Sidra",
+          "process": "Washed",
+          "roast": "",
+          "flavors": [
+            "청사과",
+            "얼그레이",
+            "시러피"
+          ],
+          "flavorColors": [
+            "#8cc63f",
+            "#c8742a",
+            "#e8c86a"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "COZY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "청사과, 얼그레이, 시러피"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #94 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Ecuador"
+            },
+            {
+              "label": "지역",
+              "value": "Yunguilla, Azuay"
+            },
+            {
+              "label": "농장",
+              "value": "Yunguilla"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Juan Peña"
+            },
+            {
+              "label": "고도",
+              "value": "1,800~2,100m"
+            },
+            {
+              "label": "품종",
+              "value": "Sidra"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Washed"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 21000
+            }
+          ],
+          "openDate": "2026-12-14",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Ecuador · Sidra · Washed"
+        },
+        {
+          "id": "1148-263",
+          "name": "#263 코스타리카 산타 테레사 SL28 화이트 허니",
+          "originalName": "[12.14 오픈] #263 코스타리카 산타 테레사 SL28 화이트 허니",
+          "nameEnglish": "Costa Rica Santa Teresa SL28 White Honey",
+          "category": "single origin",
+          "origin": "Costa Rica",
+          "region": "Santa Maria de Dota",
+          "variety": "SL28",
+          "process": "White Honey",
+          "roast": "",
+          "flavors": [
+            "자스민",
+            "백포도",
+            "꿀자몽"
+          ],
+          "flavorColors": [
+            "#f2683c",
+            "#c5d86d",
+            "#fdfcdc"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "BLOOM"
+            },
+            {
+              "label": "컵 노트",
+              "value": "자스민, 백포도, 꿀자몽"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #106 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Costa Rica"
+            },
+            {
+              "label": "지역",
+              "value": "Santa Maria de Dota"
+            },
+            {
+              "label": "가공소(스테이션)",
+              "value": "Santa Teresa 2000"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Roger Ureña Hidalgo"
+            },
+            {
+              "label": "랏(구획 구분)",
+              "value": "Plot 01"
+            },
+            {
+              "label": "고도",
+              "value": "2,050m"
+            },
+            {
+              "label": "품종",
+              "value": "SL28"
+            },
+            {
+              "label": "가공 방식",
+              "value": "White Honey"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 3
+            },
+            {
+              "label": "발효도",
+              "value": 2
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 26000
+            }
+          ],
+          "openDate": "2026-12-14",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Costa Rica · SL28 · White Honey"
+        },
+        {
+          "id": "1148-282",
+          "name": "#282 과테말라 엘 모리또 파카마라 워시드",
+          "originalName": "[12.14 오픈] #282 과테말라 엘 모리또 파카마라 워시드",
+          "nameEnglish": "Guatemala El Morito Pacamara Washed",
+          "category": "single origin",
+          "origin": "Guatemala",
+          "region": "Mataquescuintla, Jalapa",
+          "variety": "Pacamara",
+          "process": "Washed",
+          "roast": "",
+          "flavors": [
+            "화이트 플로럴",
+            "청사과",
+            "복숭아"
+          ],
+          "flavorColors": [
+            "#99d98c",
+            "#fdfcdc",
+            "#ffb4a2"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "JUICY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "화이트 플로럴, 청사과, 복숭아"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #100 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Guatemala"
+            },
+            {
+              "label": "지역",
+              "value": "Mataquescuintla, Jalapa"
+            },
+            {
+              "label": "농장",
+              "value": "El Morito"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Jose Roberto Monterroso Pineda"
+            },
+            {
+              "label": "고도",
+              "value": "2,000m"
+            },
+            {
+              "label": "품종",
+              "value": "Pacamara"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Washed"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 27000
+            }
+          ],
+          "openDate": "2026-12-14",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Guatemala · Pacamara · Washed"
+        },
+        {
+          "id": "1148-306",
+          "name": "#306 온두라스 라 레체 게이샤 워시드",
+          "originalName": "[12.14 오픈] #306 온두라스 라 레체 게이샤 워시드",
+          "nameEnglish": "Honduras La Leche Geisha Washed",
+          "category": "single origin",
+          "origin": "Honduras",
+          "region": "Santa Cruz, Marcala",
+          "variety": "Geisha",
+          "process": "Washed",
+          "roast": "",
+          "flavors": [
+            "캐모마일",
+            "머스캣",
+            "슈거케인"
+          ],
+          "flavorColors": [
+            "#efe3b8",
+            "#d9ed92",
+            "#fcaf26"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "COZY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "캐모마일, 머스캣, 슈거케인"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #100.7 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Honduras"
+            },
+            {
+              "label": "지역",
+              "value": "Santa Cruz, Marcala"
+            },
+            {
+              "label": "농장",
+              "value": "La Leche"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Angelica Calix"
+            },
+            {
+              "label": "고도",
+              "value": "1,700m"
+            },
+            {
+              "label": "품종",
+              "value": "Geisha"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Washed"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 27000
+            }
+          ],
+          "openDate": "2026-12-14",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Honduras · Geisha · Washed"
+        },
+        {
+          "id": "1148-290",
+          "name": "#290 에티오피아 함벨라 부쿠 후루파 74110 74112 제로 퍼먼테이션 워시드",
+          "originalName": "[12.21 오픈] #290 에티오피아 함벨라 부쿠 후루파 74110 74112 제로 퍼먼테이션 워시드",
+          "nameEnglish": "Ethiopia Hambela Buku Hurufa 74110, 74112 Zero Fermentation Washed",
+          "category": "single origin",
+          "origin": "Ethiopia",
+          "region": "Buku Hurufa, Hambela Wamena, West Guji",
+          "variety": "74110, 74112",
+          "process": "Zero Fermentation Washed",
+          "roast": "",
+          "flavors": [
+            "그린망고",
+            "복숭아",
+            "화이트 슈거"
+          ],
+          "flavorColors": [
+            "#fff8e7",
+            "#ffb4a2",
+            "#ffba08"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "BLOOM"
+            },
+            {
+              "label": "컵 노트",
+              "value": "그린망고, 복숭아, 화이트 슈거"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #106 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Ethiopia"
+            },
+            {
+              "label": "지역",
+              "value": "Buku Hurufa, Hambela Wamena, West Guji"
+            },
+            {
+              "label": "가공소(스테이션)",
+              "value": "Bedesa Station"
+            },
+            {
+              "label": "고도",
+              "value": "2,300m"
+            },
+            {
+              "label": "품종",
+              "value": "74110, 74112"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Zero Fermentation Washed"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 17000
+            }
+          ],
+          "openDate": "2026-12-21",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Ethiopia · 74110, 74112 · Zero Fermentation Washed"
+        },
+        {
+          "id": "1148-251",
+          "name": "#251 에티오피아 아르베고나 부르사 74158 화이트 허니",
+          "originalName": "[12.21 오픈] #251 에티오피아 아르베고나 부르사 74158 화이트 허니",
+          "nameEnglish": "Ethiopia Arbegona Bursa 74158 White Honey",
+          "category": "single origin",
+          "origin": "Ethiopia",
+          "region": "Bursa, Arbegona, Sidama",
+          "variety": "74158",
+          "process": "White Honey",
+          "roast": "",
+          "flavors": [
+            "화이트 플로럴",
+            "백포도",
+            "복숭아",
+            "레몬그라스"
+          ],
+          "flavorColors": [
+            "#ffb4a2",
+            "#fdfcdc",
+            "#c5d86d"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "BLOOM"
+            },
+            {
+              "label": "컵 노트",
+              "value": "화이트 플로럴, 백포도, 복숭아, 레몬그라스"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #105 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Ethiopia"
+            },
+            {
+              "label": "지역",
+              "value": "Bursa, Arbegona, Sidama"
+            },
+            {
+              "label": "가공소(스테이션)",
+              "value": "Bursa Main Station"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Mulugeta Muntasha, Degefu Mulugeta"
+            },
+            {
+              "label": "고도",
+              "value": "2,350m"
+            },
+            {
+              "label": "품종",
+              "value": "74158"
+            },
+            {
+              "label": "가공 방식",
+              "value": "White Honey"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 15000
+            }
+          ],
+          "openDate": "2026-12-21",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Ethiopia · 74158 · White Honey"
+        },
+        {
+          "id": "1148-287",
+          "name": "#287 에티오피아 와테 무신카 74112 74158 애너로빅 허니",
+          "originalName": "[12.21 오픈] #287 에티오피아 와테 무신카 74112 74158 애너로빅 허니",
+          "nameEnglish": "Ethiopia Wate Musinka 74112, 74158 Anaerobic Honey",
+          "category": "single origin",
+          "origin": "Ethiopia",
+          "region": "Wate Musinka, Hambela Wamena, West Guji",
+          "variety": "74112, 74158",
+          "process": "Anaerobic Honey",
+          "roast": "",
+          "flavors": [
+            "만다린 주스",
+            "열대과일",
+            "솜사탕"
+          ],
+          "flavorColors": [
+            "#f7a8c4",
+            "#ffba08",
+            "#ff9a32"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "JUICY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "만다린 주스, 열대과일, 솜사탕"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #97 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Ethiopia"
+            },
+            {
+              "label": "지역",
+              "value": "Wate Musinka, Hambela Wamena, West Guji"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Bayisa Injigu"
+            },
+            {
+              "label": "고도",
+              "value": "2,360m"
+            },
+            {
+              "label": "품종",
+              "value": "74112, 74158"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Anaerobic Honey"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 2
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 21000
+            }
+          ],
+          "openDate": "2026-12-21",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Ethiopia · 74112, 74158 · Anaerobic Honey"
+        },
+        {
+          "id": "1148-301",
+          "name": "#301 과테말라 엘 소코로 게이샤 워시드",
+          "originalName": "#301 과테말라 엘 소코로 게이샤 워시드",
+          "nameEnglish": "Guatemala El Socorro Geisha Washed",
+          "category": "special single",
+          "origin": "Guatemala",
+          "region": "Palencia, Guatemala",
+          "variety": "Geisha",
+          "process": "Washed",
+          "roast": "",
+          "flavors": [
+            "망고",
+            "레몬티",
+            "요거트"
+          ],
+          "flavorColors": [
+            "#ffba08",
+            "#f6d800",
+            "#f7b2c4"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "JUICY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "망고, 레몬티, 요거트"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #103 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Guatemala"
+            },
+            {
+              "label": "지역",
+              "value": "Palencia, Guatemala"
+            },
+            {
+              "label": "농장",
+              "value": "El Socorro"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Juan Diego de la Cerda"
+            },
+            {
+              "label": "고도",
+              "value": "1,850m"
+            },
+            {
+              "label": "품종",
+              "value": "Geisha"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Washed"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 2
+            }
+          ],
+          "prices": [
+            {
+              "label": "60g",
+              "price": 14500
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-11-30T18:20:16+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Guatemala · Geisha · Washed"
+        },
+        {
+          "id": "1148-293",
+          "name": "#293 온두라스 엘 푸엔테 산 이시드로 게이샤 익스텐디드 퍼먼테이션 워시드",
+          "originalName": "#293 온두라스 엘 푸엔테 산 이시드로 게이샤 익스텐디드 퍼먼테이션 워시드",
+          "nameEnglish": "Honduras El Puente San Isidro Geisha Extended Fermentation Washed",
+          "category": "special single",
+          "origin": "Honduras",
+          "region": "Santa Ana, La Paz",
+          "variety": "Geisha",
+          "process": "Extended Fermentation Washed",
+          "roast": "",
+          "flavors": [
+            "화이트 플로럴",
+            "복숭아",
+            "리치",
+            "브라운 슈거"
+          ],
+          "flavorColors": [
+            "#ffb4a2",
+            "#ffe5ec",
+            "#fdfcdc"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "BLOOM"
+            },
+            {
+              "label": "컵 노트",
+              "value": "화이트 플로럴, 복숭아, 리치, 브라운 슈거"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #108 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Honduras"
+            },
+            {
+              "label": "지역",
+              "value": "Santa Ana, La Paz"
+            },
+            {
+              "label": "농장",
+              "value": "El Puente, San Isidro"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Marysabel Caballero, Moisés Herrera"
+            },
+            {
+              "label": "고도",
+              "value": "1,780m"
+            },
+            {
+              "label": "품종",
+              "value": "Geisha"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Extended Fermentation Washed"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "60g",
+              "price": 16000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-11-30T18:20:16+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Honduras · Geisha · Extended Fermentation Washed"
+        },
+        {
+          "id": "1148-249",
+          "name": "#249 파나마 로메사스 세라핀 게이샤 워시드",
+          "originalName": "#249 파나마 로메사스 세라핀 게이샤 워시드",
+          "nameEnglish": "Panama Romesas Serafin Geisha Washed",
+          "category": "special single",
+          "origin": "Panama",
+          "region": "Jaramillo, Boquete, Chiriquí",
+          "variety": "Geisha",
+          "process": "Washed",
+          "roast": "",
+          "flavors": [
+            "자스민",
+            "레몬그라스",
+            "슈거케인"
+          ],
+          "flavorColors": [
+            "#efe3b8",
+            "#adc178",
+            "#fdfcdc"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "BLOOM"
+            },
+            {
+              "label": "컵 노트",
+              "value": "자스민, 레몬그라스, 슈거케인"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #105 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Panama"
+            },
+            {
+              "label": "지역",
+              "value": "Jaramillo, Boquete, Chiriquí"
+            },
+            {
+              "label": "농장",
+              "value": "Romesas"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Familia Romero Rosas"
+            },
+            {
+              "label": "랏(구획 구분)",
+              "value": "Serafin"
+            },
+            {
+              "label": "고도",
+              "value": "1,650m"
+            },
+            {
+              "label": "품종",
+              "value": "Geisha"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Washed"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 1
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "60g",
+              "price": 21000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-12-04T02:13:44+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Panama · Geisha · Washed"
+        },
+        {
+          "id": "1148-278",
+          "name": "#278 코스타리카 아시엔다 코페이 타카라 게이샤 애너로빅 내추럴",
+          "originalName": "#278 코스타리카 아시엔다 코페이 타카라 게이샤 애너로빅 내추럴",
+          "nameEnglish": "Costa Rica Hacienda Copey Takara Geisha Anaerobic Natural",
+          "category": "special single",
+          "origin": "Costa Rica",
+          "region": "Copey, Dota",
+          "variety": "Geisha",
+          "process": "Anaerobic Natural",
+          "roast": "",
+          "flavors": [
+            "자스민",
+            "오렌지",
+            "패션프루트"
+          ],
+          "flavorColors": [
+            "#dcc13a",
+            "#ff9e00",
+            "#fdfcdc"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "EXOTIC"
+            },
+            {
+              "label": "컵 노트",
+              "value": "자스민, 오렌지, 패션프루트"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #120"
+            },
+            {
+              "label": "국가",
+              "value": "Costa Rica"
+            },
+            {
+              "label": "지역",
+              "value": "Copey, Dota"
+            },
+            {
+              "label": "농장",
+              "value": "Hacienda Copey"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Daito Giken"
+            },
+            {
+              "label": "랏(구획 구분)",
+              "value": "Takara"
+            },
+            {
+              "label": "고도",
+              "value": "2,000m"
+            },
+            {
+              "label": "품종",
+              "value": "Geisha"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Anaerobic Natural"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 3
+            }
+          ],
+          "prices": [
+            {
+              "label": "60g",
+              "price": 22000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-11-30T22:13:46+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Costa Rica · Geisha · Anaerobic Natural"
+        },
+        {
+          "id": "1148-303",
+          "name": "#303 코스타리카 아시엔다 코페이 이타다끼 게이샤 워시드",
+          "originalName": "#303 코스타리카 아시엔다 코페이 이타다끼 게이샤 워시드",
+          "nameEnglish": "Costa Rica Hacienda Copey Itadaki Geisha Washed",
+          "category": "special single",
+          "origin": "Costa Rica",
+          "region": "Copey, Dota",
+          "variety": "Geisha",
+          "process": "Traditional Washed",
+          "roast": "",
+          "flavors": [
+            "화이트 플로럴",
+            "리치",
+            "복숭아",
+            "깨끗한"
+          ],
+          "flavorColors": [
+            "#ffe5ec",
+            "#fdfcdc",
+            "#ffb4a2"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "BLOOM"
+            },
+            {
+              "label": "컵 노트",
+              "value": "화이트 플로럴, 리치, 복숭아, 깨끗한"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #98 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Costa Rica"
+            },
+            {
+              "label": "지역",
+              "value": "Copey, Dota"
+            },
+            {
+              "label": "농장",
+              "value": "Hacienda Copey"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Daito Giken"
+            },
+            {
+              "label": "랏(구획 구분)",
+              "value": "Itadaki"
+            },
+            {
+              "label": "고도",
+              "value": "2,100m"
+            },
+            {
+              "label": "품종",
+              "value": "Geisha"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Traditional Washed"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 1
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "60g",
+              "price": 25000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-11-30T18:20:17+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Costa Rica · Geisha · Traditional Washed"
+        },
+        {
+          "id": "1148-275",
+          "name": "#275 과테말라 로스 아구아카토네스 게이샤 워시드",
+          "originalName": "#275 과테말라 로스 아구아카토네스 게이샤 워시드",
+          "nameEnglish": "Guatemala Los Aguacatones Geisha Washed",
+          "category": "special single",
+          "origin": "Guatemala",
+          "region": "Huehuetenango",
+          "variety": "Geisha",
+          "process": "Washed",
+          "roast": "",
+          "flavors": [
+            "엘더플라워",
+            "천도복숭아",
+            "실키한"
+          ],
+          "flavorColors": [
+            "#ee4c8e",
+            "#f27f51",
+            "#f5f1d0"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "BLOOM"
+            },
+            {
+              "label": "컵 노트",
+              "value": "엘더플라워, 천도복숭아, 실키한"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #101"
+            },
+            {
+              "label": "국가",
+              "value": "Guatemala"
+            },
+            {
+              "label": "지역",
+              "value": "Huehuetenango"
+            },
+            {
+              "label": "농장",
+              "value": "Los Aguacatones"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Fredy Morales"
+            },
+            {
+              "label": "고도",
+              "value": "2,000m"
+            },
+            {
+              "label": "품종",
+              "value": "Geisha"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Washed"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "60g",
+              "price": 26000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-11-30T18:20:16+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Guatemala · Geisha · Washed"
+        },
+        {
+          "id": "1148-255",
+          "name": "#255 과테말라 엘 인헤르또 라스 밀파스 레전더리 게이샤 내추럴 EI 03-A (2026 옥션 랏)",
+          "originalName": "#255 과테말라 엘 인헤르또 라스 밀파스 레전더리 게이샤 내추럴 EI 03-A (2026 옥션 랏)",
+          "nameEnglish": "Guatemala El Injerto Las Milpas Legendary Geisha Natural EI 03-A (2026 Auction Lot)",
+          "category": "special single",
+          "origin": "Guatemala",
+          "region": "La Libertad, Huehuetenango",
+          "variety": "Geisha",
+          "process": "Natural",
+          "roast": "",
+          "flavors": [
+            "오렌지 블라썸",
+            "열대과일",
+            "높은 인텐스"
+          ],
+          "flavorColors": [
+            "#ee4c8e",
+            "#ffba08",
+            "#fff3c4"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "EXOTIC"
+            },
+            {
+              "label": "컵 노트",
+              "value": "오렌지 블라썸, 열대과일, 높은 인텐스"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #98 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Guatemala"
+            },
+            {
+              "label": "지역",
+              "value": "La Libertad, Huehuetenango"
+            },
+            {
+              "label": "농장",
+              "value": "El Injerto"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Arturo Aguirre"
+            },
+            {
+              "label": "랏(구획 구분)",
+              "value": "Las Milpas"
+            },
+            {
+              "label": "랏(상품 단위)",
+              "value": "EI 03-A / Legendary"
+            },
+            {
+              "label": "고도",
+              "value": "1,920m"
+            },
+            {
+              "label": "품종",
+              "value": "Geisha"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Natural"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 3
+            },
+            {
+              "label": "발효도",
+              "value": 3
+            }
+          ],
+          "prices": [
+            {
+              "label": "60g",
+              "price": 47000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-11-30T18:20:16+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Guatemala · Geisha · Natural"
+        },
+        {
+          "id": "1148-269",
+          "name": "#269 파나마 잰슨 로스 알페스 게이샤 내추럴",
+          "originalName": "#269 파나마 잰슨 로스 알페스 게이샤 내추럴",
+          "nameEnglish": "Panama Janson Los Alpes Geisha Natural",
+          "category": "special single",
+          "origin": "Panama",
+          "region": "Volcán, Chiriquí",
+          "variety": "Geisha",
+          "process": "Natural",
+          "roast": "",
+          "flavors": [
+            "핑크 구아바",
+            "망고",
+            "사과",
+            "자두 요거트"
+          ],
+          "flavorColors": [
+            "#d64541",
+            "#ffba08",
+            "#f18ca0"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "JUICY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "핑크 구아바, 망고, 사과, 자두 요거트"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #98 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Panama"
+            },
+            {
+              "label": "지역",
+              "value": "Volcán, Chiriquí"
+            },
+            {
+              "label": "농장",
+              "value": "Janson Coffee, Los Alpes"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Janson Family"
+            },
+            {
+              "label": "고도",
+              "value": "1,700m"
+            },
+            {
+              "label": "품종",
+              "value": "Geisha"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Natural"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 3
+            }
+          ],
+          "prices": [
+            {
+              "label": "60g",
+              "price": 48000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "sold-out",
+          "sourceUpdatedAt": "2026-11-30T23:41:17+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Panama · Geisha · Natural"
+        },
+        {
+          "id": "1148-300",
+          "name": "#300 파나마 로스 세니소스 페를라 게이샤 콜드 퍼먼테이션 내추럴",
+          "originalName": "#300 파나마 로스 세니소스 페를라 게이샤 콜드 퍼먼테이션 내추럴",
+          "nameEnglish": "Panama Los Cenizos Perla Geisha Cold Fermentation Natural",
+          "category": "special single",
+          "origin": "Panama",
+          "region": "Cerro Punta, Chiriquí",
+          "variety": "Geisha",
+          "process": "Cold Fermentation Natural, Dark Room Dry",
+          "roast": "",
+          "flavors": [
+            "라벤더",
+            "체리",
+            "포도",
+            "복숭아",
+            "실키한",
+            "깨끗한"
+          ],
+          "flavorColors": [
+            "#bfa0db",
+            "#e61457",
+            "#cdb4db"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "EXOTIC"
+            },
+            {
+              "label": "컵 노트",
+              "value": "라벤더, 체리, 포도, 복숭아, 실키한, 깨끗한"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #103 / Stronghold S7X"
+            },
+            {
+              "label": "국가",
+              "value": "Panama"
+            },
+            {
+              "label": "지역",
+              "value": "Cerro Punta, Chiriquí"
+            },
+            {
+              "label": "농장",
+              "value": "Los Cenizos"
+            },
+            {
+              "label": "랏(구획 구분)",
+              "value": "Perla"
+            },
+            {
+              "label": "고도",
+              "value": "1,950m"
+            },
+            {
+              "label": "품종",
+              "value": "Geisha"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Cold Fermentation Natural, Dark Room Dry"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 3
+            }
+          ],
+          "prices": [
+            {
+              "label": "20g",
+              "price": 65000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-11-30T18:20:16+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Panama · Geisha · Cold Fermentation Natural, Dark Room Dry"
+        },
+        {
+          "id": "1148-279",
+          "name": "#279 엘살바도르 엘 코나카스테 게이샤 워시드",
+          "originalName": "[12.4 오픈] #279 엘살바도르 엘 코나카스테 게이샤 워시드",
+          "nameEnglish": "El Salvador El Conacaste Geisha Washed",
+          "category": "special single",
+          "origin": "El Salvador",
+          "region": "Metapán, Santa Ana",
+          "variety": "Geisha",
+          "process": "Washed",
+          "roast": "",
+          "flavors": [
+            "자스민",
+            "만다린",
+            "화이트 슈거"
+          ],
+          "flavorColors": [
+            "#ff9a32",
+            "#f7b2c4",
+            "#fdfcdc"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "BLOOM"
+            },
+            {
+              "label": "컵 노트",
+              "value": "자스민, 만다린, 화이트 슈거"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #100 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "El Salvador"
+            },
+            {
+              "label": "지역",
+              "value": "Metapán, Santa Ana"
+            },
+            {
+              "label": "농장",
+              "value": "El Conacaste"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Giancarlo Rusconi"
+            },
+            {
+              "label": "랏(상품 단위)",
+              "value": "#5"
+            },
+            {
+              "label": "고도",
+              "value": "1,700~1,800m"
+            },
+            {
+              "label": "품종",
+              "value": "Geisha"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Washed"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 1
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "60g",
+              "price": 17000
+            }
+          ],
+          "openDate": "2026-12-04",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "El Salvador · Geisha · Washed"
+        },
+        {
+          "id": "1148-280",
+          "name": "#280 엘살바도르 엘 코나카스테 게이샤 내추럴",
+          "originalName": "[12.4 오픈] #280 엘살바도르 엘 코나카스테 게이샤 내추럴",
+          "nameEnglish": "El Salvador El Conacaste Geisha Natural",
+          "category": "special single",
+          "origin": "El Salvador",
+          "region": "Metapán, Santa Ana",
+          "variety": "Geisha",
+          "process": "Natural",
+          "roast": "",
+          "flavors": [
+            "캐모마일",
+            "자두",
+            "슈거케인"
+          ],
+          "flavorColors": [
+            "#efe3b8",
+            "#d6303f",
+            "#fdf0c4"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "COZY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "캐모마일, 자두, 슈거케인"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #103 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "El Salvador"
+            },
+            {
+              "label": "지역",
+              "value": "Metapán, Santa Ana"
+            },
+            {
+              "label": "농장",
+              "value": "El Conacaste"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Giancarlo Rusconi"
+            },
+            {
+              "label": "랏(상품 단위)",
+              "value": "#6"
+            },
+            {
+              "label": "고도",
+              "value": "1,700~1,800m"
+            },
+            {
+              "label": "품종",
+              "value": "Geisha"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Natural"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 2
+            }
+          ],
+          "prices": [
+            {
+              "label": "60g",
+              "price": 18000
+            }
+          ],
+          "openDate": "2026-12-04",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "El Salvador · Geisha · Natural"
+        },
+        {
+          "id": "1148-297",
+          "name": "#297 파나마 로스 포조스 CCD 게이샤 인트린식 프로세스",
+          "originalName": "[12.4 오픈] #297 파나마 로스 포조스 CCD 게이샤 인트린식 프로세스",
+          "nameEnglish": "Panama Los Pozos CCD Geisha Intrinsic Process",
+          "category": "special single",
+          "origin": "Panama",
+          "region": "Tierras Altas, Chiriquí",
+          "variety": "Geisha",
+          "process": "Intrinsic Process",
+          "roast": "",
+          "flavors": [
+            "포도사탕",
+            "파인애플",
+            "초콜릿"
+          ],
+          "flavorColors": [
+            "#5a1418",
+            "#f99d1c",
+            "#bfa0db"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "EXOTIC"
+            },
+            {
+              "label": "컵 노트",
+              "value": "포도사탕, 파인애플, 초콜릿"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #110 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Panama"
+            },
+            {
+              "label": "지역",
+              "value": "Tierras Altas, Chiriquí"
+            },
+            {
+              "label": "농장",
+              "value": "Finca Los Pozos"
+            },
+            {
+              "label": "가공소(스테이션)",
+              "value": "Creativa Coffee District (CCD)"
+            },
+            {
+              "label": "고도",
+              "value": "1,800m"
+            },
+            {
+              "label": "품종",
+              "value": "Geisha"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Intrinsic Process"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 3
+            },
+            {
+              "label": "발효도",
+              "value": 3
+            }
+          ],
+          "prices": [
+            {
+              "label": "60g",
+              "price": 20000
+            }
+          ],
+          "openDate": "2026-12-04",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Panama · Geisha · Intrinsic Process"
+        },
+        {
+          "id": "1148-273",
+          "name": "#273 파나마 알티에리 미마 에스테이트 루시 게이샤 내추럴",
+          "originalName": "[12.4 오픈] #273 파나마 알티에리 미마 에스테이트 루시 게이샤 내추럴",
+          "nameEnglish": "Panama Altieri Mima Estate Luci Geisha Natural",
+          "category": "special single",
+          "origin": "Panama",
+          "region": "Alto Quiel, Boquete, Chiriquí",
+          "variety": "Geisha",
+          "process": "Natural",
+          "roast": "",
+          "flavors": [
+            "히비스커스",
+            "딸기",
+            "트로피컬 주스"
+          ],
+          "flavorColors": [
+            "#ffba08",
+            "#fb6f92",
+            "#dd2d4a"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "JUICY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "히비스커스, 딸기, 트로피컬 주스"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #103 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Panama"
+            },
+            {
+              "label": "지역",
+              "value": "Alto Quiel, Boquete, Chiriquí"
+            },
+            {
+              "label": "농장",
+              "value": "Altieri, Mima Estate"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Altieri Family"
+            },
+            {
+              "label": "랏(구획 구분)",
+              "value": "Luci"
+            },
+            {
+              "label": "고도",
+              "value": "1,900m"
+            },
+            {
+              "label": "품종",
+              "value": "Geisha"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Natural"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 3
+            },
+            {
+              "label": "발효도",
+              "value": 3
+            }
+          ],
+          "prices": [
+            {
+              "label": "60g",
+              "price": 55000
+            }
+          ],
+          "openDate": "2026-12-04",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Panama · Geisha · Natural"
+        },
+        {
+          "id": "1148-298",
+          "name": "#298 파나마 TNT 디그나 누네즈 게이샤 피베리 내추럴 콜드 노벰버 레인",
+          "originalName": "[12.4 오픈] #298 파나마 TNT 디그나 누네즈 게이샤 피베리 내추럴 콜드 노벰버 레인",
+          "nameEnglish": "Panama TNT Digna Nuñez Geisha Peaberry Natural Cold November Rain",
+          "category": "special single",
+          "origin": "Panama",
+          "region": "Santa Clara, Renacimiento, Chiriquí",
+          "variety": "Geisha Peaberry",
+          "process": "Natural Cold November Rain",
+          "roast": "",
+          "flavors": [
+            "멜론",
+            "무화과",
+            "브라운 슈거"
+          ],
+          "flavorColors": [
+            "#a8d08d",
+            "#b5358a",
+            "#c92a45"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "EXOTIC"
+            },
+            {
+              "label": "컵 노트",
+              "value": "멜론, 무화과, 브라운 슈거"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #103 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Panama"
+            },
+            {
+              "label": "지역",
+              "value": "Santa Clara, Renacimiento, Chiriquí"
+            },
+            {
+              "label": "농장",
+              "value": "Talamanca Coffee Farm"
+            },
+            {
+              "label": "가공소(스테이션)",
+              "value": "TNT Coffee Lab"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Digna Nuñez"
+            },
+            {
+              "label": "고도",
+              "value": "1,300~1,450m"
+            },
+            {
+              "label": "품종",
+              "value": "Geisha Peaberry"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Natural Cold November Rain"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 3
+            }
+          ],
+          "prices": [
+            {
+              "label": "60g",
+              "price": 56000
+            }
+          ],
+          "openDate": "2026-12-04",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Panama · Geisha Peaberry · Natural Cold November Rain"
+        },
+        {
+          "id": "1148-299",
+          "name": "#299 파나마 디그나 누네즈 게이샤 워시드",
+          "originalName": "[12.7 오픈] #299 파나마 디그나 누네즈 게이샤 워시드",
+          "nameEnglish": "Panama Digna Nuñez Geisha Washed",
+          "category": "special single",
+          "origin": "Panama",
+          "region": "Santa Clara, Renacimiento, Chiriquí",
+          "variety": "Geisha",
+          "process": "Washed",
+          "roast": "",
+          "flavors": [
+            "자스민",
+            "오렌지",
+            "블랙티"
+          ],
+          "flavorColors": [
+            "#ad657c",
+            "#ff9e00",
+            "#fdfcdc"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "COZY"
+            },
+            {
+              "label": "컵 노트",
+              "value": "자스민, 오렌지, 블랙티"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #103 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Panama"
+            },
+            {
+              "label": "지역",
+              "value": "Santa Clara, Renacimiento, Chiriquí"
+            },
+            {
+              "label": "농장",
+              "value": "Talamanca Coffee Farm"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Digna Nuñez"
+            },
+            {
+              "label": "고도",
+              "value": "1,300~1,450m"
+            },
+            {
+              "label": "품종",
+              "value": "Geisha"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Washed"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 1
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "60g",
+              "price": 23000
+            }
+          ],
+          "openDate": "2026-12-07",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Panama · Geisha · Washed"
+        },
+        {
+          "id": "1148-292",
+          "name": "#292 과테말라 라 그란 만사나 게이샤 내추럴",
+          "originalName": "[12.7 오픈] #292 과테말라 라 그란 만사나 게이샤 내추럴",
+          "nameEnglish": "Guatemala La Gran Manzana Geisha Natural",
+          "category": "special single",
+          "origin": "Guatemala",
+          "region": "Huehuetenango",
+          "variety": "Geisha",
+          "process": "Natural",
+          "roast": "",
+          "flavors": [
+            "라즈베리",
+            "로제와인",
+            "밀크 초콜릿"
+          ],
+          "flavorColors": [
+            "#9b0214",
+            "#e4244d",
+            "#fed7da"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "EXOTIC"
+            },
+            {
+              "label": "컵 노트",
+              "value": "라즈베리, 로제와인, 밀크 초콜릿"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #110 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Guatemala"
+            },
+            {
+              "label": "지역",
+              "value": "Huehuetenango"
+            },
+            {
+              "label": "농장",
+              "value": "La Gran Manzana"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Alejandro Morales, Fredy Morales"
+            },
+            {
+              "label": "고도",
+              "value": "1,950m"
+            },
+            {
+              "label": "품종",
+              "value": "Geisha"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Natural"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 3
+            },
+            {
+              "label": "발효도",
+              "value": 3
+            }
+          ],
+          "prices": [
+            {
+              "label": "60g",
+              "price": 30000
+            }
+          ],
+          "openDate": "2026-12-07",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Guatemala · Geisha · Natural"
+        },
+        {
+          "id": "1148-272",
+          "name": "#272 파나마 로스트 오리진 모간 에스테이트 게이샤 내추럴",
+          "originalName": "[12.7 오픈] #272 파나마 로스트 오리진 모간 에스테이트 게이샤 내추럴",
+          "nameEnglish": "Panama Lost Origin Morgan Estate Geisha Natural",
+          "category": "special single",
+          "origin": "Panama",
+          "region": "Bambito, Chiriquí",
+          "variety": "Geisha",
+          "process": "Natural",
+          "roast": "",
+          "flavors": [
+            "망고스틴",
+            "황도",
+            "오렌지 젤리"
+          ],
+          "flavorColors": [
+            "#ff9e00",
+            "#fbc97a",
+            "#8e3fbf"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "EXOTIC"
+            },
+            {
+              "label": "컵 노트",
+              "value": "망고스틴, 황도, 오렌지 젤리"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #96 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Panama"
+            },
+            {
+              "label": "지역",
+              "value": "Bambito, Chiriquí"
+            },
+            {
+              "label": "농장",
+              "value": "Morgan Estate"
+            },
+            {
+              "label": "가공소(스테이션)",
+              "value": "Lost Origin Coffee Lab"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Morgan Family"
+            },
+            {
+              "label": "고도",
+              "value": "1,800~2,000m"
+            },
+            {
+              "label": "품종",
+              "value": "Geisha"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Natural"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 3
+            },
+            {
+              "label": "발효도",
+              "value": 3
+            }
+          ],
+          "prices": [
+            {
+              "label": "60g",
+              "price": 80000
+            }
+          ],
+          "openDate": "2026-12-07",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Panama · Geisha · Natural"
+        },
+        {
+          "id": "1148-295",
+          "name": "#295 파나마 블랙 문 치로소 애너로빅 내추럴 Lot.06",
+          "originalName": "[12.14 오픈] #295 파나마 블랙 문 치로소 애너로빅 내추럴 Lot.06",
+          "nameEnglish": "Panama Black Moon Chiroso Anaerobic Natural Lot.06",
+          "category": "special single",
+          "origin": "Panama",
+          "region": "Alto Quiel, Boquete, Chiriquí",
+          "variety": "Chiroso",
+          "process": "Anaerobic Natural",
+          "roast": "",
+          "flavors": [
+            "무화과",
+            "건망고",
+            "과일 초콜릿"
+          ],
+          "flavorColors": [
+            "#9a3b2e",
+            "#ffba08",
+            "#b5358a"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "EXOTIC"
+            },
+            {
+              "label": "컵 노트",
+              "value": "무화과, 건망고, 과일 초콜릿"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #103 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Panama"
+            },
+            {
+              "label": "지역",
+              "value": "Alto Quiel, Boquete, Chiriquí"
+            },
+            {
+              "label": "농장",
+              "value": "Black Moon"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Hunter Tedman"
+            },
+            {
+              "label": "랏(상품 단위)",
+              "value": "Lot.06"
+            },
+            {
+              "label": "고도",
+              "value": "1,700m"
+            },
+            {
+              "label": "품종",
+              "value": "Chiroso"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Anaerobic Natural"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 2
+            }
+          ],
+          "prices": [
+            {
+              "label": "60g",
+              "price": 29000
+            }
+          ],
+          "openDate": "2026-12-14",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Panama · Chiroso · Anaerobic Natural"
+        },
+        {
+          "id": "1148-254",
+          "name": "#254 에티오피아 알로 싱글 팜 커스터마이즈드 74158 워시드 DRD",
+          "originalName": "[12.14 오픈] #254 에티오피아 알로 싱글 팜 커스터마이즈드 74158 워시드 DRD",
+          "nameEnglish": "Ethiopia Alo Single Farm Customized 74158 Washed DRD",
+          "category": "special single",
+          "origin": "Ethiopia",
+          "region": "Alo, Bensa, Sidama",
+          "variety": "74158",
+          "process": "Washed, Dark Room Dry",
+          "roast": "",
+          "flavors": [
+            "엘더플라워",
+            "망고스틴",
+            "실키한",
+            "복숭아"
+          ],
+          "flavorColors": [
+            "#ffb4a2",
+            "#8e3fbf",
+            "#f5f1d0"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "EXOTIC"
+            },
+            {
+              "label": "컵 노트",
+              "value": "엘더플라워, 망고스틴, 실키한, 복숭아"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #105 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Ethiopia"
+            },
+            {
+              "label": "지역",
+              "value": "Alo, Bensa, Sidama"
+            },
+            {
+              "label": "농장",
+              "value": "Alo Coffee"
+            },
+            {
+              "label": "가공소(스테이션)",
+              "value": "Murago Advanced Facility Center"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Tamiru Tadesse"
+            },
+            {
+              "label": "고도",
+              "value": "2,400m+"
+            },
+            {
+              "label": "품종",
+              "value": "74158"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Washed, Dark Room Dry"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 1
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "60g",
+              "price": 36000
+            }
+          ],
+          "openDate": "2026-12-14",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Ethiopia · 74158 · Washed, Dark Room Dry"
+        },
+        {
+          "id": "1148-296",
+          "name": "#296 파나마 심비오시스 밤비토 게이샤 내추럴",
+          "originalName": "[12.14 오픈] #296 파나마 심비오시스 밤비토 게이샤 내추럴",
+          "nameEnglish": "Panama Symbiosis Bambito Geisha Natural",
+          "category": "special single",
+          "origin": "Panama",
+          "region": "Bambito, Cerro Punta, Chiriquí",
+          "variety": "Geisha",
+          "process": "Natural",
+          "roast": "",
+          "flavors": [
+            "핑크 플로럴",
+            "오렌지 잼",
+            "잘 익은 복숭아"
+          ],
+          "flavorColors": [
+            "#ff9e00",
+            "#ffb4a2",
+            "#ee4c8e"
+          ],
+          "specs": [
+            {
+              "label": "컵 노트",
+              "value": "핑크 플로럴, 오렌지 잼, 잘 익은 복숭아"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #102 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Panama"
+            },
+            {
+              "label": "지역",
+              "value": "Bambito, Cerro Punta, Chiriquí"
+            },
+            {
+              "label": "가공소(스테이션)",
+              "value": "Black Moon"
+            },
+            {
+              "label": "프로듀서",
+              "value": "Hunter Tedman"
+            },
+            {
+              "label": "랏(상품 단위)",
+              "value": "Project Symbiosis"
+            },
+            {
+              "label": "고도",
+              "value": "1,950m"
+            },
+            {
+              "label": "품종",
+              "value": "Geisha"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Natural"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 4
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 2
+            }
+          ],
+          "prices": [
+            {
+              "label": "60g",
+              "price": 57000
+            }
+          ],
+          "openDate": "2026-12-14",
+          "availability": "upcoming",
+          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Panama · Geisha · Natural"
+        },
+        {
+          "id": "1148-b7d0f996f",
+          "name": "클라리멘토 카라멜로 드립백 (12g × 5ea)",
+          "originalName": "클라리멘토 카라멜로 드립백 (12g × 5ea)",
+          "nameEnglish": "CLARIMENTO Caramelo Drip Bag",
+          "category": "easy",
+          "origin": "",
+          "region": "",
+          "variety": "",
+          "process": "",
+          "roast": "",
+          "flavors": [
+            "베리 스윗",
+            "딸기 초콜릿",
+            "히비스커스 티",
+            "요거트",
+            "자두 사탕"
+          ],
+          "flavorColors": [
+            "#84558e",
+            "#dd2d4a",
+            "#fb6f92"
+          ],
+          "specs": [
+            {
+              "label": "컵 노트",
+              "value": "베리 스윗, 딸기 초콜릿, 히비스커스 티, 요거트, 자두 사탕"
+            },
+            {
+              "label": "로스팅",
+              "value": "Medium Light"
+            },
+            {
+              "label": "내용량",
+              "value": "12g × 5ea"
+            },
+            {
+              "label": "구성",
+              "value": "Ethiopia Nigusse Gemeda Hatessa 74158 Natural 55% / Ethiopia Bombe 74158 Washed 30% / Ethiopia Mitiku Kawiso 74110, 74158 Natural 15%"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 3
+            }
+          ],
+          "prices": [
+            {
+              "label": "1box",
+              "price": 8000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "sold-out",
+          "sourceUpdatedAt": "2026-11-30T21:57:01+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": ""
+        },
+        {
+          "id": "1148-bcbc19527",
+          "name": "클라리멘토 디카페인 드립백 (12g × 5ea)",
+          "originalName": "클라리멘토 디카페인 드립백 (12g × 5ea)",
+          "nameEnglish": "CLARIMENTO Decaffeinated Drip Bag",
+          "category": "easy",
+          "origin": "",
+          "region": "",
+          "variety": "",
+          "process": "",
+          "roast": "",
+          "flavors": [
+            "카카오 닙스",
+            "조청",
+            "꿀",
+            "깨끗한",
+            "말린 과일",
+            "누룽지 사탕"
+          ],
+          "flavorColors": [
+            "#7a4a22",
+            "#7b3f2a",
+            "#f47d29"
+          ],
+          "specs": [
+            {
+              "label": "컵 노트",
+              "value": "카카오 닙스, 조청, 꿀, 깨끗한, 말린 과일, 누룽지 사탕"
+            },
+            {
+              "label": "로스팅",
+              "value": "Medium Dark"
+            },
+            {
+              "label": "내용량",
+              "value": "12g × 5ea"
+            },
+            {
+              "label": "구성",
+              "value": "Colombia Sugar Cane EA Decaffeinated 100%"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 1
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 1
+            }
+          ],
+          "prices": [
+            {
+              "label": "1box",
+              "price": 8000
+            }
+          ],
+          "openDate": "2026-12-01",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-12-01T00:07:51+09:00",
+          "decaf": true,
+          "darkRoast": false,
+          "summary": ""
+        }
+      ],
+      "detailsCheckedAt": "2026-12-04T03:31:21.997Z"
+    },
+    {
+      "schemaVersion": 1,
       "title": "[글로벌 월픽 (11/6~11/12)] SEY",
       "edition": "global",
       "month": "2026-11",
