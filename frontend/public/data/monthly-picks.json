@@ -11,7 +11,7 @@
       "roastery": "클라리멘토",
       "sourceUrl": "https://unspecialty.com/product/detail.html?product_no=1148",
       "detailSourceUrl": "https://d22c6ea6lqg2pi.cloudfront.net/CLARIMENTO2/CLARIMENTO2.json",
-      "sourceCheckedAt": "2026-12-04T03:31:21.995Z",
+      "sourceCheckedAt": "2026-12-14T10:37:50.356Z",
       "items": [
         {
           "id": "1148-bd229c7e1",
@@ -45,7 +45,7 @@
             },
             {
               "label": "로스팅",
-              "value": "Light #104.5 / GIESEN W15"
+              "value": "Light #104.5 / IMF RM6"
             },
             {
               "label": "블렌드 구성",
@@ -74,7 +74,7 @@
           ],
           "openDate": "2026-12-01",
           "availability": "available",
-          "sourceUpdatedAt": "2026-11-30T18:20:15+09:00",
+          "sourceUpdatedAt": "2026-12-05T18:16:17+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": ""
@@ -112,7 +112,7 @@
             },
             {
               "label": "로스팅",
-              "value": "Light #99.6 / GIESEN W15"
+              "value": "Light #99.6 / IMF RM6"
             },
             {
               "label": "블렌드 구성",
@@ -140,8 +140,8 @@
             }
           ],
           "openDate": "2026-12-01",
-          "availability": "available",
-          "sourceUpdatedAt": "2026-12-04T02:39:24+09:00",
+          "availability": "sold-out",
+          "sourceUpdatedAt": "2026-12-05T18:16:17+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": ""
@@ -180,7 +180,7 @@
             },
             {
               "label": "로스팅",
-              "value": "Light #98.8 / GIESEN W15"
+              "value": "Light #98.8 / IMF RM6"
             },
             {
               "label": "블렌드 구성",
@@ -209,7 +209,7 @@
           ],
           "openDate": "2026-12-01",
           "availability": "available",
-          "sourceUpdatedAt": "2026-12-03T17:00:31+09:00",
+          "sourceUpdatedAt": "2026-12-05T18:16:17+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": ""
@@ -247,7 +247,7 @@
             },
             {
               "label": "로스팅",
-              "value": "Light #99.3 / GIESEN W15"
+              "value": "Light #99.3 / IMF RM6"
             },
             {
               "label": "블렌드 구성",
@@ -276,7 +276,7 @@
           ],
           "openDate": "2026-12-04",
           "availability": "available",
-          "sourceUpdatedAt": "2026-12-02T11:04:05+09:00",
+          "sourceUpdatedAt": "2026-12-05T18:16:17+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": ""
@@ -314,7 +314,7 @@
             },
             {
               "label": "로스팅",
-              "value": "Light #102.8 / GIESEN W15"
+              "value": "Light #102.8 / IMF RM6"
             },
             {
               "label": "블렌드 구성",
@@ -342,8 +342,76 @@
             }
           ],
           "openDate": "2026-12-07",
-          "availability": "upcoming",
-          "sourceUpdatedAt": "2026-12-03T16:07:51+09:00",
+          "availability": "sold-out",
+          "sourceUpdatedAt": "2026-12-10T17:06:01+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": ""
+        },
+        {
+          "id": "1148-be04d2999",
+          "name": "화이트 블룸 (언스페셜티 블렌드)",
+          "originalName": "[12.8 오픈] 화이트 블룸 (언스페셜티 블렌드)",
+          "nameEnglish": "White Bloom",
+          "category": "unspecialty blend",
+          "origin": "",
+          "region": "",
+          "variety": "",
+          "process": "",
+          "roast": "",
+          "flavors": [
+            "자스민",
+            "복숭아",
+            "만다린",
+            "리치",
+            "슈거케인"
+          ],
+          "flavorColors": [
+            "#ff9a32",
+            "#ffb4a2",
+            "#fdfcdc"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "BLOOM"
+            },
+            {
+              "label": "컵 노트",
+              "value": "자스민, 복숭아, 만다린, 리치, 슈거케인"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #102 / IMF RM6"
+            },
+            {
+              "label": "블렌드 구성",
+              "value": "Ethiopia Guji Hambella Wate Heirloom Washed 60% / Colombia Finca La Guayacana Geisha Anaerobic Washed 40%"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 2
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 21000
+            }
+          ],
+          "openDate": "2026-12-08",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-12-10T11:35:51+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": ""
@@ -900,7 +968,7 @@
           ],
           "openDate": "2026-12-01",
           "availability": "available",
-          "sourceUpdatedAt": "2026-12-01T19:39:14+09:00",
+          "sourceUpdatedAt": "2026-12-06T21:35:56+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": "Ethiopia · Heirloom · Washed"
@@ -990,7 +1058,7 @@
           ],
           "openDate": "2026-12-01",
           "availability": "available",
-          "sourceUpdatedAt": "2026-12-01T00:18:02+09:00",
+          "sourceUpdatedAt": "2026-12-07T13:44:47+09:00",
           "decaf": true,
           "darkRoast": false,
           "summary": "Ethiopia · 74110, 74112 · Natural, Mountain Water Decaffeinated"
@@ -1355,7 +1423,7 @@
           ],
           "openDate": "2026-12-01",
           "availability": "sold-out",
-          "sourceUpdatedAt": "2026-12-01T09:37:37+09:00",
+          "sourceUpdatedAt": "2026-12-07T13:44:47+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": "Ethiopia · 74158 · Zero Fermentation Washed"
@@ -1445,7 +1513,7 @@
           ],
           "openDate": "2026-12-01",
           "availability": "sold-out",
-          "sourceUpdatedAt": "2026-11-30T18:20:15+09:00",
+          "sourceUpdatedAt": "2026-12-07T13:44:47+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": "Ethiopia · 74158 · Natural"
@@ -1539,7 +1607,7 @@
           ],
           "openDate": "2026-12-01",
           "availability": "sold-out",
-          "sourceUpdatedAt": "2026-11-30T18:20:15+09:00",
+          "sourceUpdatedAt": "2026-12-07T13:44:47+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": "Ethiopia · 74158 · Zero Fermentation Mechanical Washed"
@@ -1625,7 +1693,7 @@
           ],
           "openDate": "2026-12-01",
           "availability": "sold-out",
-          "sourceUpdatedAt": "2026-12-04T02:13:44+09:00",
+          "sourceUpdatedAt": "2026-12-07T13:44:47+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": "Panama · Geisha · Traditional Washed"
@@ -1718,7 +1786,7 @@
             }
           ],
           "openDate": "2026-12-07",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-02T11:04:05+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -1808,7 +1876,7 @@
             }
           ],
           "openDate": "2026-12-07",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-02T11:04:05+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -1902,8 +1970,8 @@
             }
           ],
           "openDate": "2026-12-07",
-          "availability": "upcoming",
-          "sourceUpdatedAt": "2026-12-02T11:04:05+09:00",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-12-13T23:52:08+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": "Honduras · Pacamara · Washed"
@@ -1988,7 +2056,7 @@
             }
           ],
           "openDate": "2026-12-07",
-          "availability": "upcoming",
+          "availability": "sold-out",
           "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -2079,7 +2147,7 @@
             }
           ],
           "openDate": "2026-12-07",
-          "availability": "upcoming",
+          "availability": "sold-out",
           "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -2174,7 +2242,7 @@
             }
           ],
           "openDate": "2026-12-07",
-          "availability": "upcoming",
+          "availability": "sold-out",
           "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -2264,7 +2332,7 @@
             }
           ],
           "openDate": "2026-12-07",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -2358,11 +2426,106 @@
             }
           ],
           "openDate": "2026-12-07",
-          "availability": "upcoming",
+          "availability": "sold-out",
           "sourceUpdatedAt": "2026-12-02T11:06:25+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": "Costa Rica · Typica · Red Honey"
+        },
+        {
+          "id": "1148-311",
+          "name": "#311 에티오피아 알로 74158 워시드 스카이 프로젝트: EE",
+          "originalName": "[12.11 오픈] #311 에티오피아 알로 74158 워시드 스카이 프로젝트: EE",
+          "nameEnglish": "Ethiopia Alo 74158 Washed Sky Project: EE",
+          "category": "single origin",
+          "origin": "Ethiopia",
+          "region": "Alo, Bensa, Sidama",
+          "variety": "74158",
+          "process": "Washed",
+          "roast": "",
+          "flavors": [
+            "자스민",
+            "넥타린",
+            "리치 요거트",
+            "사과주스"
+          ],
+          "flavorColors": [
+            "#f5a462",
+            "#fbe3e8",
+            "#fdf5d6"
+          ],
+          "specs": [
+            {
+              "label": "커피톤",
+              "value": "BLOOM"
+            },
+            {
+              "label": "컵 노트",
+              "value": "자스민, 넥타린, 리치 요거트, 사과주스"
+            },
+            {
+              "label": "로스팅",
+              "value": "Light #103.7 / IMF RM6"
+            },
+            {
+              "label": "국가",
+              "value": "Ethiopia"
+            },
+            {
+              "label": "지역",
+              "value": "Alo, Bensa, Sidama"
+            },
+            {
+              "label": "농장",
+              "value": "Alo Coffee"
+            },
+            {
+              "label": "농장주 / 프로듀서",
+              "value": "Tamiru Tadesse"
+            },
+            {
+              "label": "랏(상품 단위)",
+              "value": "Sky Project: EE"
+            },
+            {
+              "label": "고도",
+              "value": "2,450m"
+            },
+            {
+              "label": "품종",
+              "value": "74158"
+            },
+            {
+              "label": "가공 방식",
+              "value": "Washed"
+            }
+          ],
+          "gauges": [
+            {
+              "label": "산미",
+              "value": 3
+            },
+            {
+              "label": "바디감",
+              "value": 2
+            },
+            {
+              "label": "발효도",
+              "value": 2
+            }
+          ],
+          "prices": [
+            {
+              "label": "150g",
+              "price": 37000
+            }
+          ],
+          "openDate": "2026-12-11",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-12-11T20:29:49+09:00",
+          "decaf": false,
+          "darkRoast": false,
+          "summary": "Ethiopia · 74158 · Washed"
         },
         {
           "id": "1148-286",
@@ -2452,7 +2615,7 @@
             }
           ],
           "openDate": "2026-12-14",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -2546,7 +2709,7 @@
             }
           ],
           "openDate": "2026-12-14",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -2636,7 +2799,7 @@
             }
           ],
           "openDate": "2026-12-14",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -2726,7 +2889,7 @@
             }
           ],
           "openDate": "2026-12-14",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -2820,7 +2983,7 @@
             }
           ],
           "openDate": "2026-12-14",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -2910,7 +3073,7 @@
             }
           ],
           "openDate": "2026-12-14",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -3000,7 +3163,7 @@
             }
           ],
           "openDate": "2026-12-14",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -3353,7 +3516,7 @@
             }
           ],
           "openDate": "2026-12-01",
-          "availability": "available",
+          "availability": "sold-out",
           "sourceUpdatedAt": "2026-11-30T18:20:16+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -3538,7 +3701,7 @@
             }
           ],
           "openDate": "2026-12-01",
-          "availability": "available",
+          "availability": "sold-out",
           "sourceUpdatedAt": "2026-12-04T02:13:44+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -4655,7 +4818,7 @@
             }
           ],
           "openDate": "2026-12-07",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -4745,7 +4908,7 @@
             }
           ],
           "openDate": "2026-12-07",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -4839,7 +5002,7 @@
             }
           ],
           "openDate": "2026-12-07",
-          "availability": "upcoming",
+          "availability": "sold-out",
           "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -4933,7 +5096,7 @@
             }
           ],
           "openDate": "2026-12-14",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -5028,7 +5191,7 @@
             }
           ],
           "openDate": "2026-12-14",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -5118,7 +5281,7 @@
             }
           ],
           "openDate": "2026-12-14",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -5186,8 +5349,8 @@
             }
           ],
           "openDate": "2026-12-01",
-          "availability": "sold-out",
-          "sourceUpdatedAt": "2026-11-30T21:57:01+09:00",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-12-07T15:44:27+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": ""
@@ -5256,13 +5419,13 @@
           ],
           "openDate": "2026-12-01",
           "availability": "available",
-          "sourceUpdatedAt": "2026-12-01T00:07:51+09:00",
+          "sourceUpdatedAt": "2026-12-07T15:44:27+09:00",
           "decaf": true,
           "darkRoast": false,
           "summary": ""
         }
       ],
-      "detailsCheckedAt": "2026-12-04T03:31:21.997Z"
+      "detailsCheckedAt": "2026-12-14T10:37:50.359Z"
     },
     {
       "schemaVersion": 1,
