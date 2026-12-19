@@ -25,3 +25,16 @@ test("non-special source without coffee is still rejected", () => {
   assert.throws(() => normalizeMonthlySource({ ...metadata, edition: "regular" }, data), /원두 항목이 없는/);
   assert.equal(goodsKind("something-else"), "기타 상품");
 });
+
+test("two specials on sale at the same time each get a series button", async () => {
+  const { currentEditionTabs } = await import("../src/utils/currentMonthlyCatalog.js");
+  const editions = [["regular", "월픽"], ["small", "스몰 월픽"], ["special", "스페셜 월픽"]];
+  const rows = [
+    { edition: "special", roastery: "A", sourceUrl: "s1", goods: [{}] },
+    { edition: "regular", roastery: "R", sourceUrl: "r", items: [{}] },
+    { edition: "special", roastery: "B", sourceUrl: "s2", goods: [{}] },
+  ];
+  const tabs = currentEditionTabs(rows, editions);
+  assert.deepEqual(tabs.map((t) => [t.label, t.product.roastery, t.shared]), [["월픽", "R", false], ["스페셜 월픽", "A", true], ["스페셜 월픽", "B", true]]);
+  assert.equal(new Set(tabs.map((t) => t.key)).size, 3);
+});
