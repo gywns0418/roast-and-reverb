@@ -17,7 +17,7 @@ import BeanArtwork from "../../components/beans/BeanArtwork.jsx";
 import GoodsArtwork, { goodsGroup } from "../../components/beans/GoodsArtwork.jsx";
 import { monthlyCatalog, importMonthlyUrl } from "../../api/monthlyCatalog.js";
 import { catalogAvailability } from "../../utils/catalogAvailability.js";
-import { currentMonthlyCatalog } from "../../utils/currentMonthlyCatalog.js";
+import { currentMonthlyCatalog, currentEditionTabs } from "../../utils/currentMonthlyCatalog.js";
 import {
   readMonthlyFavorites,
   saveMonthlyFavorite,
@@ -115,6 +115,7 @@ export default function MonthlyPickPage() {
   }, []);
   const currentCatalog = currentMonthlyCatalog(catalog);
   const product = currentCatalog.find((p) => p.sourceUrl === series) || currentCatalog[0];
+  const editionTabs = currentEditionTabs(currentCatalog, editions);
   const allBeans = catalog.flatMap((owner) =>
     owner.items.map((bean) => ({ ...bean, owner })),
   );
@@ -229,7 +230,7 @@ export default function MonthlyPickPage() {
           {goodsMode ? (
             <div className="goods-aside">
               <p className="goods-aside-kicker">커피가 아닌 스페셜 월픽</p>
-              <p className="goods-aside-copy">이번 스페셜 월픽은 {product.roastery}의 후추·향신료예요. 원두가 아니어서 취향 매칭·기록·비교에는 쓰지 않고, 판매처에 공개된 상품 이름만 보여 드려요.</p>
+              <p className="goods-aside-copy">이번 스페셜 월픽은 {product.roastery}의 커피가 아닌 상품이에요. 원두가 아니어서 취향 매칭·기록·비교에는 쓰지 않고, 판매처에 공개된 상품 이름만 보여 드려요.</p>
               <section className="monthly-restored-filters goods-filters" aria-label="상품 분류">
               <fieldset><legend>상품 분류</legend><div className="monthly-filter-chips">
                 {[["all", "전체", goods.length], ...goodsKinds.map((kind) => [kind, kind, goods.filter((item) => item.kind === kind).length])].map(([key, label, count]) => <button key={key} type="button" aria-pressed={goodsFilter === key} onClick={() => setGoodsFilter(key)}><span className="monthly-filter-check" aria-hidden="true">{goodsFilter === key ? "✓" : ""}</span>{label} <small>{count}개</small></button>)}
@@ -304,12 +305,11 @@ export default function MonthlyPickPage() {
           <div className="monthly-library-results">
           <div
             className="monthly-editions"
-            style={{gridTemplateColumns: `repeat(${Math.max(1, editions.filter(([key]) => currentCatalog.some(p => p.edition === key)).length)}, minmax(0, 1fr))`}}
+            style={{gridTemplateColumns: `repeat(${Math.max(1, editionTabs.length)}, minmax(0, 1fr))`}}
             role="group"
             aria-label="월픽 시리즈"
           >
-            {editions.filter(([key]) => currentCatalog.some(row => row.edition === key)).map(([key, label]) => {
-              const p = currentCatalog.find((row) => row.edition === key);
+            {editionTabs.map(({key, label, product: p}) => {
               return (
                 <button
                   key={key}
