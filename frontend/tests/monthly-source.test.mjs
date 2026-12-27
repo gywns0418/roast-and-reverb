@@ -143,3 +143,26 @@ test('special monthly picks are recognised by their own title and sale dates',()
  const html=['[11월 커피 월픽] 정규 (11/1~11/30)','[11월 커피 스페셜 월픽] 스페셜 (11/20~11/30)','[10월 커피 스페셜 월픽] 지난달 (10/20~10/31)'].map((t,i)=>`<a href="/product/detail.html?product_no=${950+i}"><span>${t}</span></a>`).join('');
  assert.equal(discoverMonthlyUrls(html,now).length,2);
 });
+
+test("a shipping date in the page text never changes the pick year", () => {
+  const html = '<meta property="og:title" content="[글로벌 월픽 (12/24~12/30)] Market Lane Coffee - 언스페셜티 몰"><usf-general-price-list rel="https://unspecialty-community-bucket.s3.ap-northeast-2.amazonaws.com/MARKETLANE/MARKETLANE.json">통관 절차를 거쳐 2027년 1/14(목)부터 출고';
+  const metadata = parseSourceHtml(html, "https://unspecialty.com/product/detail.html?product_no=1269", new Date("2026-12-27T03:00:00Z"));
+  assert.equal(metadata.month, "2026-12");
+  assert.equal(metadata.saleStart, "2026-12-24");
+  assert.equal(metadata.saleEnd, "2026-12-30");
+});
+test("sale periods and openings that cross New Year keep the right years", () => {
+  const title = "[글로벌 월픽 (12/31~1/6)] Roaster";
+  for (const now of ["2026-12-31T03:00:00Z", "2027-01-02T03:00:00Z"]) {
+    const edition = monthlyEdition(title, new Date(now));
+    assert.deepEqual([edition.month, edition.saleStart, edition.saleEnd], ["2026-12", "2026-12-31", "2027-01-06"], now);
+  }
+  assert.equal(monthlyEdition("[1월 커피 월픽 (1/1~1/31)] Roaster", new Date("2026-12-31T16:00:00Z")).month, "2027-01");
+  const product = normalizeMonthlySource(
+    { ...monthlyEdition(title, new Date("2026-12-31T03:00:00Z")), sourceUrl: "https://unspecialty.com/product/detail.html?product_no=1" },
+    { items: [{ name: "[1.3 오픈] #1 Coffee", type: "single origin", openAt: 1 }] },
+    new Date("2026-12-31T03:00:00Z"),
+  );
+  assert.equal(product.items[0].openDate, "2027-01-03");
+  assert.equal(product.items[0].availability, "upcoming");
+});

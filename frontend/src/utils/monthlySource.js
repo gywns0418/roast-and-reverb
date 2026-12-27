@@ -33,14 +33,19 @@ const unescapeHtml = (value) =>
     .replaceAll("&amp;", "&")
     .replaceAll("&quot;", '"')
     .replaceAll("&#39;", "'");
+// Titles carry no year. Around New Year, December sees January picks and January sees last December's.
+function yearOf(month, now) {
+  const [year, current] = new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit'}).format(now).split('-').map(Number);
+  const gap = Number(month) - current;
+  return gap === -11 ? year + 1 : gap >= 6 ? year - 1 : year;
+}
 export function monthlyEdition(title, now = new Date()) {
   const edition = /스페셜\s*(?:커피\s*)?월픽/.test(title) ? 'special' : /글로벌\s*(?:커피\s*)?월픽/.test(title) ? 'global' : /커피\s*스몰\s*월픽/.test(title) ? 'small' : /커피\s*월픽/.test(title) ? 'regular' : null;
   const period = title.match(/\((\d{1,2})\/(\d{1,2})\s*~\s*(\d{1,2})\/(\d{1,2})\)/);
   const month = Number(title.match(/(\d{1,2})월\s*커피/)?.[1] || (edition === 'global' || edition === 'special' ? period?.[1] : 0));
   if (!edition || month < 1 || month > 12) throw new Error('지원하는 커피 월픽 제목이 아닙니다.');
-  const year = new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Seoul',year:'numeric'}).format(now);
-  const date = (m,d) => {const value=`${year}-${m.padStart(2,'0')}-${d.padStart(2,'0')}`;if(new Date(value+'T00:00:00Z').toISOString().slice(0,10)!==value)throw new Error('판매 날짜를 확인해 주세요.');return value;};
-  return {edition, month:`${year}-${String(month).padStart(2,'0')}`, ...(period?{saleStart:date(period[1],period[2]),saleEnd:date(period[3],period[4])}:{})};
+  const date = (m,d) => {const value=`${yearOf(m,now)}-${m.padStart(2,'0')}-${d.padStart(2,'0')}`;if(new Date(value+'T00:00:00Z').toISOString().slice(0,10)!==value)throw new Error('판매 날짜를 확인해 주세요.');return value;};
+  return {edition, month:`${yearOf(month,now)}-${String(month).padStart(2,'0')}`, ...(period?{saleStart:date(period[1],period[2]),saleEnd:date(period[3],period[4])}:{})};
 }
 export function discoverMonthlyUrls(html, now = new Date()) {
  const expected=monthlyEdition(`[${Number(new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Seoul',month:'numeric'}).format(now))}월 커피 월픽]`,now).month;
@@ -63,8 +68,6 @@ export function parseSourceHtml(html, url, now = new Date()) {
     throw new Error(
       "월픽 제목 또는 공개 원두 자료를 찾지 못했습니다. 이전 자료는 유지합니다.",
     );
-  const year =
-    html.match(/(20\d{2})년\s*\d{1,2}\//)?.[1] || String(now.getFullYear());
   let stock = {};
   const encoded = html.match(
     /var\s+option_stock_data\s*=\s*'((?:\\.|[^'\\])*)'/,
@@ -79,7 +82,6 @@ export function parseSourceHtml(html, url, now = new Date()) {
   return {
     title,
     ...edition,
-    month: `${year}-${edition.month.slice(5)}`,
     roastery: title.replace(/^\[[^\]]*월픽[^\]]*\]\s*/, "").replace(/\s*\(.*$/, "").trim(),
     sourceUrl: sourceUrl(url),
     detailSourceUrl: dataUrl(unescapeHtml(detail)),
@@ -90,10 +92,31 @@ export function parseSourceHtml(html, url, now = new Date()) {
 const cleanName = (name) => name.replace(/^\[[^\]]*오픈\]\s*/, "").trim();
 const COFFEE_TYPES = ["single origin", "special single", "blend", "unspecialty blend", "easy"];
 const GOODS_KINDS = { blend: "블렌드", whole: "통후추·싱글 오리진", bbuchu: "뿌추", tools: "도구" };
-export const goodsKind = (type = "") => GOODS_KINDS[String(type).split("-").pop()] || "기타 상품";
+export const goodsKind = (type = "", name = "") => {
+  if (!COFFEE_TYPES.includes(type)) return GOODS_KINDS[String(type).split("-").pop()] || "기타 상품";
+  if (/뿌추/.test(name)) return GOODS_KINDS.bbuchu;
+  if (/블렌드/.test(name)) return GOODS_KINDS.blend;
+  return /싱글\s*오리진|페퍼|후추|향신료/.test(name) ? GOODS_KINDS.whole : "기타 상품";
+};
+// The vendor also files goods (citrus, pepper) under coffee types, so a special pick
+// counts as coffee only when its title says so or the source has coffee-only facts.
+const COFFEE_SPECS = ["품종", "가공 방식", "로스팅 포인트", "컵 노트"];
+const hasCoffeeFacts = (item) =>
+  item?.agtron != null ||
+  (item?.details?.specs || []).some((spec) => COFFEE_SPECS.includes(spec.label) && (spec.value || spec.entries));
+const isCoffeeSource = (metadata, data) =>
+  metadata.edition !== "special" ||
+  /^\[[^\]]*커피[^\]]*월픽/.test(metadata.title || "") ||
+  data.items.some(hasCoffeeFacts);
 export function normalizeMonthlySource(metadata, data, now = new Date()) {
   if (!Array.isArray(data.items))
     throw new Error("공개 원두 자료 형식이 바뀌었습니다.");
+  const coffeeSource = isCoffeeSource(metadata, data);
+  // An opening month earlier than the pick month belongs to the next year (December pick, January opening).
+  const openingDate = (month, day) => {
+    const [year, pickMonth] = metadata.month.split("-").map(Number);
+    return `${Number(month) - pickMonth <= -6 ? year + 1 : year}-${month.padStart(2, "0")}-${day.padStart(2, "0")}`;
+  };
   const opening = { 0: metadata.saleStart || `${metadata.month}-01` };
   const categoryOpenings = {};
   let lastOpening = opening[0];
@@ -101,7 +124,7 @@ export function normalizeMonthlySource(metadata, data, now = new Date()) {
     const match =
       row.type === "date-divider" && row.src?.match(/(\d{1,2})\/(\d{1,2})/);
     if (match)
-      lastOpening = `${metadata.month.slice(0, 4)}-${match[1].padStart(2, "0")}-${match[2].padStart(2, "0")}`;
+      lastOpening = openingDate(match[1], match[2]);
     if (row.type === "coffee" && row.openAt != null && row.openAt !== 0) {
       opening[row.openAt] = lastOpening;
       categoryOpenings[`${row.src}:${row.openAt}`] = lastOpening;
@@ -114,7 +137,7 @@ export function normalizeMonthlySource(metadata, data, now = new Date()) {
     day: "2-digit",
   }).format(now);
   const items = data.items
-    .filter((item) => COFFEE_TYPES.includes(item.type))
+    .filter((item) => coffeeSource && COFFEE_TYPES.includes(item.type))
     .map((item, index) => {
       const specs = (item.details?.specs || [])
         .filter((spec) => spec.label && (spec.value || spec.entries))
@@ -134,7 +157,7 @@ export function normalizeMonthlySource(metadata, data, now = new Date()) {
       );
       const explicitOpen = item.name.match(/^\[(\d{1,2})\.(\d{1,2})\s*오픈\]/);
       const openDate = explicitOpen
-        ? `${metadata.month.slice(0, 4)}-${explicitOpen[1].padStart(2, "0")}-${explicitOpen[2].padStart(2, "0")}`
+        ? openingDate(explicitOpen[1], explicitOpen[2])
         : item.openAt === 0
           ? opening[0]
           : categoryOpenings[`${item.type}:${item.openAt}`] ||
@@ -210,13 +233,13 @@ export function normalizeMonthlySource(metadata, data, now = new Date()) {
   // A special pick can be non-coffee goods (e.g. pepper). Keep them apart from beans:
   // names only, never matched to taste, recorded as coffee, or given a bean image.
   const goods = items.length || metadata.edition !== "special" ? [] : data.items
-    .filter((item) => item?.name && !COFFEE_TYPES.includes(item.type))
+    .filter((item) => item?.name && (!coffeeSource || !COFFEE_TYPES.includes(item.type)))
     .slice(0, 60)
     .map((item) => ({
       id: `${metadata.sourceUrl.split("=")[1]}-g${[...cleanName(item.name)].reduce((hash, char) => (Math.imul(hash, 31) + char.charCodeAt(0)) >>> 0, 0).toString(16)}`,
       name: cleanName(item.name),
       nameEnglish: String(item.nameEnglish || "").replace(/\s+/g, " ").trim(),
-      kind: goodsKind(item.type),
+      kind: goodsKind(item.type, item.name),
     }));
   if (!items.length && !goods.length)
     throw new Error("원두 항목이 없는 자료입니다. 기존 월픽을 유지합니다.");
