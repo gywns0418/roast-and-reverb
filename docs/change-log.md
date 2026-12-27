@@ -567,3 +567,4 @@ CI신규실패: npm audit가 Vite7.3.6의수정가능advisory묶음을HIGH로검
 - 의존성: `npm audit fix`로 lockfile만 갱신. vite 7.3.7 → 7.3.8(GHSA-p4f5-76q4-ffq7, critical, 개발 서버), semver 7.8.6·6.3.2(GHSA-rfgr-cjwv-66j6). 감사 0건.
 - 이미지: 12월 언스페셜티 블렌드 10종 검토 대기(기존 9 + 글로벌 1, 글로벌은 공개 컵노트 없음). 공통 원두 이미지 유지, 판매처 HEX 보존.
 - 검증: 프런트 테스트 전체 통과(회귀 테스트 3개 추가), build, 비밀정보 검사 PASS, 이미지 검사 exit 2(위 10종).
+- CI 수정: PR #164 첫 Verify에서 배포 이미지 검사(Trivy)가 새로 공개된 백엔드 취약점 2건으로 실패 → Spring Boot 4.1.1 → 4.1.3(CVE-2026-59414), Tomcat 11.0.27 → 11.0.29(CVE-2026-118028). Java 21 Maven verify 34개 통과. 백엔드는 현재 운영하지 않음(GitHub Pages만 사용).
