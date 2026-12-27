@@ -38,3 +38,20 @@ test("two specials on sale at the same time each get a series button", async () 
   assert.deepEqual(tabs.map((t) => [t.label, t.product.roastery, t.shared]), [["월픽", "R", false], ["스페셜 월픽", "A", true], ["스페셜 월픽", "B", true]]);
   assert.equal(new Set(tabs.map((t) => t.key)).size, 3);
 });
+
+test("goods filed under coffee types stay goods unless the source has coffee facts", () => {
+  const items = [
+    { name: "귤 말랭이 (3ea)", type: "single origin", openAt: 0, options: [], flavors: [] },
+    { name: "레드 팝 (언스페셜티 블렌드) (15g)", type: "unspecialty blend", openAt: 0, options: [], flavors: [] },
+    { name: "캄폿 라운드 블랙 페퍼 (15g)", type: "single origin", openAt: 0, options: [], flavors: [] },
+    { name: "싱글오리진 13종 디스커버리 세트 (총 87g)", type: "single origin", openAt: 0, options: [], flavors: [] },
+    { name: "톳뿌추 (1.5g x 15ea)", type: "special single", openAt: 0, options: [], flavors: [] },
+  ];
+  const now = new Date("2026-11-16T00:00:00Z");
+  const product = normalizeMonthlySource(metadata, { items }, now);
+  assert.equal(product.items.length, 0);
+  assert.deepEqual(product.goods.map((g) => g.kind), ["기타 상품", "블렌드", "통후추·싱글 오리진", "통후추·싱글 오리진", "뿌추"]);
+  const coffee = { name: "#1 에티오피아", type: "single origin", openAt: 0, details: { specs: [{ label: "컵 노트", value: "자스민" }] } };
+  assert.equal(normalizeMonthlySource(metadata, { items: [coffee] }, now).items.length, 1);
+  assert.equal(normalizeMonthlySource({ ...metadata, title: "[스페셜 커피 월픽 (11/12~11/25)] 로스터리" }, { items: [items[0]] }, now).items.length, 1);
+});

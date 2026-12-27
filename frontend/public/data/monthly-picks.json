@@ -3,6 +3,259 @@
   "products": [
     {
       "schemaVersion": 1,
+      "title": "[스페셜 월픽 (12/17~12/30)] 귤메달",
+      "edition": "special",
+      "month": "2026-12",
+      "saleStart": "2026-12-17",
+      "saleEnd": "2026-12-30",
+      "roastery": "귤메달",
+      "sourceUrl": "https://unspecialty.com/product/detail.html?product_no=1226",
+      "detailSourceUrl": "https://unspecialty-community-bucket.s3.ap-northeast-2.amazonaws.com/gyulmedal_202612/gyulmedal_202612.json",
+      "sourceCheckedAt": "2026-12-19T01:27:24.609Z",
+      "items": [],
+      "goods": [
+        {
+          "id": "1226-g39338b7c",
+          "name": "언스페셜티 ONLY 에디션 (감귤 1kg + 레드향 1kg + 오렌지필쇼콜라)",
+          "nameEnglish": "Unspecialty Only Edition",
+          "kind": "기타 상품"
+        },
+        {
+          "id": "1226-g3b4607b6",
+          "name": "귤 취향키트 (4종 × 2set)",
+          "nameEnglish": "Citrus Taste Kit",
+          "kind": "기타 상품"
+        },
+        {
+          "id": "1226-g2c2f7812",
+          "name": "윈터프린스 (3kg)",
+          "nameEnglish": "Winter Prince",
+          "kind": "기타 상품"
+        },
+        {
+          "id": "1226-g617f248",
+          "name": "같은 크기 다른 맛 (감귤 1kg + 홍매향 1kg)",
+          "nameEnglish": "Same Size, Different Taste",
+          "kind": "기타 상품"
+        },
+        {
+          "id": "1226-g1154f402",
+          "name": "붉은 귤 두 가지 (레드향 1kg + 홍매향 1kg)",
+          "nameEnglish": "Two Red Citrus",
+          "kind": "기타 상품"
+        },
+        {
+          "id": "1226-gc3959b09",
+          "name": "생김새부터 다른 둘 (레드향 1kg + 한라봉 1kg)",
+          "nameEnglish": "Different by Look",
+          "kind": "기타 상품"
+        },
+        {
+          "id": "1226-g1bbf6337",
+          "name": "감귤 초코딥스",
+          "nameEnglish": "Tangerine Choco Dips",
+          "kind": "기타 상품"
+        },
+        {
+          "id": "1226-gf10440bd",
+          "name": "귤 말랭이 (3ea)",
+          "nameEnglish": "Dried Tangerine",
+          "kind": "기타 상품"
+        },
+        {
+          "id": "1226-g114aef30",
+          "name": "오렌지필쇼콜라",
+          "nameEnglish": "Orange Peel Chocolat",
+          "kind": "기타 상품"
+        },
+        {
+          "id": "1226-gb3c88c7c",
+          "name": "레몬필쇼콜라",
+          "nameEnglish": "Lemon Peel Chocolat",
+          "kind": "기타 상품"
+        }
+      ],
+      "detailsCheckedAt": "2026-12-19T01:27:24.609Z"
+    },
+    {
+      "schemaVersion": 1,
+      "title": "[글로벌 월픽 (12/24~12/30)] Market Lane Coffee",
+      "edition": "global",
+      "month": "2026-12",
+      "saleStart": "2026-12-24",
+      "saleEnd": "2026-12-30",
+      "roastery": "Market Lane Coffee",
+      "sourceUrl": "https://unspecialty.com/product/detail.html?product_no=1269",
+      "detailSourceUrl": "https://unspecialty-community-bucket.s3.ap-northeast-2.amazonaws.com/MARKETLANE/MARKETLANE.json",
+      "sourceCheckedAt": "2026-12-27T03:22:47.044Z",
+      "items": [
+        {
+          "id": "1269-b2a21b284",
+          "name": "언스페셜티 블렌드",
+          "originalName": "언스페셜티 블렌드",
+          "nameEnglish": "",
+          "category": "unspecialty blend",
+          "origin": "",
+          "region": "",
+          "variety": "",
+          "process": "",
+          "roast": "",
+          "flavors": [],
+          "flavorColors": [
+            "#ffb4a2",
+            "#9d0208",
+            "#f26a8d"
+          ],
+          "specs": [],
+          "gauges": [],
+          "prices": [],
+          "openDate": "2026-12-24",
+          "availability": "available",
+          "sourceUpdatedAt": null,
+          "decaf": false,
+          "darkRoast": false,
+          "summary": ""
+        },
+        {
+          "id": "1269-1",
+          "name": "#1 마림부스 브라질 파젠다 프로그레소 펄프드 내추럴 (에스프레소용)",
+          "originalName": "#1 마림부스 브라질 파젠다 프로그레소 펄프드 내추럴 (에스프레소용)",
+          "nameEnglish": "",
+          "category": "single origin",
+          "origin": "",
+          "region": "",
+          "variety": "",
+          "process": "",
+          "roast": "",
+          "flavors": [],
+          "flavorColors": [
+            "#7f4419",
+            "#9b2226",
+            "#a84300"
+          ],
+          "specs": [],
+          "gauges": [],
+          "prices": [],
+          "openDate": "2026-12-24",
+          "availability": "available",
+          "sourceUpdatedAt": null,
+          "decaf": false,
+          "darkRoast": false,
+          "summary": ""
+        },
+        {
+          "id": "1269-2",
+          "name": "#2 과테말라 코반 산타 이사벨 카투라 워시드",
+          "originalName": "#2 과테말라 코반 산타 이사벨 카투라 워시드",
+          "nameEnglish": "",
+          "category": "single origin",
+          "origin": "",
+          "region": "",
+          "variety": "",
+          "process": "",
+          "roast": "",
+          "flavors": [],
+          "flavorColors": [
+            "#dfa128",
+            "#b5304a",
+            "#ff7900"
+          ],
+          "specs": [],
+          "gauges": [],
+          "prices": [],
+          "openDate": "2026-12-24",
+          "availability": "available",
+          "sourceUpdatedAt": null,
+          "decaf": false,
+          "darkRoast": false,
+          "summary": ""
+        },
+        {
+          "id": "1269-3",
+          "name": "#3 에티오피아 구지 지게사 쿠루메·월리쇼 내추럴",
+          "originalName": "#3 에티오피아 구지 지게사 쿠루메·월리쇼 내추럴",
+          "nameEnglish": "",
+          "category": "single origin",
+          "origin": "",
+          "region": "",
+          "variety": "",
+          "process": "",
+          "roast": "",
+          "flavors": [],
+          "flavorColors": [
+            "#ffb3c6",
+            "#ffba08",
+            "#6247aa"
+          ],
+          "specs": [],
+          "gauges": [],
+          "prices": [],
+          "openDate": "2026-12-24",
+          "availability": "available",
+          "sourceUpdatedAt": null,
+          "decaf": false,
+          "darkRoast": false,
+          "summary": ""
+        },
+        {
+          "id": "1269-4",
+          "name": "#4 케냐 니에리 가차타 AA 워시드",
+          "originalName": "#4 케냐 니에리 가차타 AA 워시드",
+          "nameEnglish": "",
+          "category": "single origin",
+          "origin": "",
+          "region": "",
+          "variety": "",
+          "process": "",
+          "roast": "",
+          "flavors": [],
+          "flavorColors": [
+            "#8ac926",
+            "#5e60ce",
+            "#560bad"
+          ],
+          "specs": [],
+          "gauges": [],
+          "prices": [],
+          "openDate": "2026-12-24",
+          "availability": "available",
+          "sourceUpdatedAt": null,
+          "decaf": false,
+          "darkRoast": false,
+          "summary": ""
+        },
+        {
+          "id": "1269-5",
+          "name": "#5 콜롬비아 안티오키아 로마베르데 치로소 워시드",
+          "originalName": "#5 콜롬비아 안티오키아 로마베르데 치로소 워시드",
+          "nameEnglish": "",
+          "category": "single origin",
+          "origin": "",
+          "region": "",
+          "variety": "",
+          "process": "",
+          "roast": "",
+          "flavors": [],
+          "flavorColors": [
+            "#d81b60",
+            "#fcd5ce",
+            "#f18ca0"
+          ],
+          "specs": [],
+          "gauges": [],
+          "prices": [],
+          "openDate": "2026-12-24",
+          "availability": "available",
+          "sourceUpdatedAt": null,
+          "decaf": false,
+          "darkRoast": false,
+          "summary": ""
+        }
+      ],
+      "detailsCheckedAt": "2026-12-27T03:22:47.045Z"
+    },
+    {
+      "schemaVersion": 1,
       "title": "[12월 커피 스몰월픽 (12/18~12/31)] 스티머스 커피",
       "edition": "small",
       "month": "2026-12",
@@ -11,7 +264,7 @@
       "roastery": "스티머스 커피",
       "sourceUrl": "https://unspecialty.com/product/detail.html?product_no=1245",
       "detailSourceUrl": "https://d22c6ea6lqg2pi.cloudfront.net/STEAMERS/STEAMERS.json",
-      "sourceCheckedAt": "2026-12-19T01:27:24.151Z",
+      "sourceCheckedAt": "2026-12-27T03:22:47.090Z",
       "items": [
         {
           "id": "1245-b79dd05d0",
@@ -436,7 +689,7 @@
             }
           ],
           "openDate": "2026-12-18",
-          "availability": "available",
+          "availability": "sold-out",
           "sourceUpdatedAt": "2026-12-17T15:41:24+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -527,7 +780,7 @@
             }
           ],
           "openDate": "2026-12-18",
-          "availability": "available",
+          "availability": "sold-out",
           "sourceUpdatedAt": "2026-12-17T15:43:46+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -615,7 +868,7 @@
             }
           ],
           "openDate": "2026-12-18",
-          "availability": "available",
+          "availability": "sold-out",
           "sourceUpdatedAt": "2026-12-17T16:27:02+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -789,7 +1042,7 @@
             }
           ],
           "openDate": "2026-12-18",
-          "availability": "available",
+          "availability": "sold-out",
           "sourceUpdatedAt": "2026-12-17T16:27:02+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -873,7 +1126,7 @@
             }
           ],
           "openDate": "2026-12-18",
-          "availability": "available",
+          "availability": "sold-out",
           "sourceUpdatedAt": "2026-12-17T16:27:02+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -1486,7 +1739,7 @@
             }
           ],
           "openDate": "2026-12-18",
-          "availability": "available",
+          "availability": "sold-out",
           "sourceUpdatedAt": "2026-12-17T21:16:45+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -1659,7 +1912,7 @@
             }
           ],
           "openDate": "2026-12-24",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-17T15:52:12+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -1747,7 +2000,7 @@
             }
           ],
           "openDate": "2026-12-24",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-17T16:19:07+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -1831,8 +2084,8 @@
             }
           ],
           "openDate": "2026-12-24",
-          "availability": "upcoming",
-          "sourceUpdatedAt": "2026-12-17T16:19:53+09:00",
+          "availability": "sold-out",
+          "sourceUpdatedAt": "2026-12-23T19:52:44+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": "Ethiopia · Kurume · Natural"
@@ -1918,7 +2171,7 @@
             }
           ],
           "openDate": "2026-12-24",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-17T15:52:12+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -2006,7 +2259,7 @@
             }
           ],
           "openDate": "2026-12-24",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-17T15:52:12+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -2094,7 +2347,7 @@
             }
           ],
           "openDate": "2026-12-24",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-17T16:21:40+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -2178,7 +2431,7 @@
             }
           ],
           "openDate": "2026-12-24",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-17T21:17:13+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -2362,7 +2615,7 @@
             }
           ],
           "openDate": "2026-12-18",
-          "availability": "available",
+          "availability": "sold-out",
           "sourceUpdatedAt": "2026-12-17T15:52:12+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -2449,7 +2702,7 @@
             }
           ],
           "openDate": "2026-12-18",
-          "availability": "available",
+          "availability": "sold-out",
           "sourceUpdatedAt": "2026-12-17T15:52:12+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -2807,7 +3060,7 @@
             }
           ],
           "openDate": "2026-12-18",
-          "availability": "available",
+          "availability": "sold-out",
           "sourceUpdatedAt": "2026-12-17T15:52:12+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -3711,7 +3964,7 @@
             }
           ],
           "openDate": "2026-12-24",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-17T15:52:12+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -3795,8 +4048,8 @@
             }
           ],
           "openDate": "2026-12-24",
-          "availability": "upcoming",
-          "sourceUpdatedAt": "2026-12-17T15:52:12+09:00",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-12-23T19:53:08+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": "Ethiopia · 74158 · Natural"
@@ -3887,7 +4140,7 @@
             }
           ],
           "openDate": "2026-12-24",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-17T15:52:12+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -3979,7 +4232,7 @@
             }
           ],
           "openDate": "2026-12-24",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-18T00:09:36+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -4075,8 +4328,8 @@
             }
           ],
           "openDate": "2026-12-24",
-          "availability": "upcoming",
-          "sourceUpdatedAt": "2026-12-17T15:52:12+09:00",
+          "availability": "available",
+          "sourceUpdatedAt": "2026-12-23T19:53:56+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": "Panama · Geisha · Washed (Milky Way Processing)"
@@ -4166,8 +4419,8 @@
             }
           ],
           "openDate": "2026-12-24",
-          "availability": "upcoming",
-          "sourceUpdatedAt": "2026-12-17T15:52:12+09:00",
+          "availability": "sold-out",
+          "sourceUpdatedAt": "2026-12-23T19:53:40+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": "Panama · Typica · Natural"
@@ -4258,7 +4511,7 @@
             }
           ],
           "openDate": "2026-12-24",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-17T15:52:12+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -4350,7 +4603,7 @@
             }
           ],
           "openDate": "2026-12-24",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-17T15:52:12+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -4442,7 +4695,7 @@
             }
           ],
           "openDate": "2026-12-24",
-          "availability": "upcoming",
+          "availability": "available",
           "sourceUpdatedAt": "2026-12-17T15:52:12+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -4650,7 +4903,7 @@
           "summary": ""
         }
       ],
-      "detailsCheckedAt": "2026-12-19T01:27:24.154Z"
+      "detailsCheckedAt": "2026-12-27T03:22:47.092Z"
     },
     {
       "schemaVersion": 1,
@@ -4662,7 +4915,7 @@
       "roastery": "클라리멘토",
       "sourceUrl": "https://unspecialty.com/product/detail.html?product_no=1148",
       "detailSourceUrl": "https://d22c6ea6lqg2pi.cloudfront.net/CLARIMENTO2/CLARIMENTO2.json",
-      "sourceCheckedAt": "2026-12-19T01:27:24.184Z",
+      "sourceCheckedAt": "2026-12-27T03:22:47.115Z",
       "items": [
         {
           "id": "1148-bd229c7e1",
@@ -5062,7 +5315,7 @@
           ],
           "openDate": "2026-12-08",
           "availability": "available",
-          "sourceUpdatedAt": "2026-12-17T23:32:11+09:00",
+          "sourceUpdatedAt": "2026-12-23T23:51:00+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": ""
@@ -5124,8 +5377,8 @@
             }
           ],
           "openDate": "2026-12-17",
-          "availability": "available",
-          "sourceUpdatedAt": "2026-12-17T23:21:12+09:00",
+          "availability": "sold-out",
+          "sourceUpdatedAt": "2026-12-24T15:28:50+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": ""
@@ -5596,7 +5849,7 @@
           ],
           "openDate": "2026-12-01",
           "availability": "available",
-          "sourceUpdatedAt": "2026-11-30T18:20:15+09:00",
+          "sourceUpdatedAt": "2026-12-19T22:49:15+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": "Honduras · Parainema · Fully Washed"
@@ -5866,7 +6119,7 @@
           ],
           "openDate": "2026-12-01",
           "availability": "available",
-          "sourceUpdatedAt": "2026-12-18T11:55:28+09:00",
+          "sourceUpdatedAt": "2026-12-24T15:28:50+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": "Ethiopia · 74110, 74112 · Natural"
@@ -5957,7 +6210,7 @@
           ],
           "openDate": "2026-12-01",
           "availability": "available",
-          "sourceUpdatedAt": "2026-11-30T23:41:17+09:00",
+          "sourceUpdatedAt": "2026-12-24T15:28:50+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": "Kenya · SL34, SL28, Ruiru 11, Batian · Fully Washed"
@@ -6591,7 +6844,7 @@
           ],
           "openDate": "2026-12-07",
           "availability": "available",
-          "sourceUpdatedAt": "2026-12-02T11:04:05+09:00",
+          "sourceUpdatedAt": "2026-12-22T21:08:48+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": "Ethiopia · Heirloom · Natural"
@@ -6685,7 +6938,7 @@
           ],
           "openDate": "2026-12-07",
           "availability": "available",
-          "sourceUpdatedAt": "2026-12-13T23:52:08+09:00",
+          "sourceUpdatedAt": "2026-12-19T22:49:15+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": "Honduras · Pacamara · Washed"
@@ -7047,7 +7300,7 @@
           ],
           "openDate": "2026-12-07",
           "availability": "sold-out",
-          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "sourceUpdatedAt": "2026-12-24T00:01:31+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": "Mexico · Geisha · Natural"
@@ -7141,7 +7394,7 @@
           ],
           "openDate": "2026-12-07",
           "availability": "sold-out",
-          "sourceUpdatedAt": "2026-12-02T11:06:25+09:00",
+          "sourceUpdatedAt": "2026-12-24T00:01:29+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": "Costa Rica · Typica · Red Honey"
@@ -7235,7 +7488,7 @@
             }
           ],
           "openDate": "2026-12-11",
-          "availability": "available",
+          "availability": "sold-out",
           "sourceUpdatedAt": "2026-12-11T20:29:49+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -7514,7 +7767,7 @@
           ],
           "openDate": "2026-12-14",
           "availability": "sold-out",
-          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "sourceUpdatedAt": "2026-12-24T00:01:30+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": "Ethiopia · 74110, 74112 Peaberry · Natural"
@@ -7604,7 +7857,7 @@
           ],
           "openDate": "2026-12-14",
           "availability": "sold-out",
-          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "sourceUpdatedAt": "2026-12-24T00:01:30+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": "Ecuador · Sidra · Washed"
@@ -7697,7 +7950,7 @@
             }
           ],
           "openDate": "2026-12-14",
-          "availability": "available",
+          "availability": "sold-out",
           "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -7877,8 +8130,8 @@
             }
           ],
           "openDate": "2026-12-14",
-          "availability": "available",
-          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "availability": "sold-out",
+          "sourceUpdatedAt": "2026-12-23T17:50:03+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": "Honduras · Geisha · Washed"
@@ -7963,8 +8216,8 @@
             }
           ],
           "openDate": "2026-12-21",
-          "availability": "upcoming",
-          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "availability": "sold-out",
+          "sourceUpdatedAt": "2026-12-24T00:01:30+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": "Ethiopia · 74110, 74112 · Zero Fermentation Washed"
@@ -8054,8 +8307,8 @@
             }
           ],
           "openDate": "2026-12-21",
-          "availability": "upcoming",
-          "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
+          "availability": "sold-out",
+          "sourceUpdatedAt": "2026-12-24T00:01:30+09:00",
           "decaf": false,
           "darkRoast": false,
           "summary": "Ethiopia · 74158 · White Honey"
@@ -8140,7 +8393,7 @@
             }
           ],
           "openDate": "2026-12-21",
-          "availability": "upcoming",
+          "availability": "sold-out",
           "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -9348,7 +9601,7 @@
             }
           ],
           "openDate": "2026-12-04",
-          "availability": "available",
+          "availability": "sold-out",
           "sourceUpdatedAt": "2026-12-02T11:04:06+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -10143,83 +10396,7 @@
           "summary": ""
         }
       ],
-      "detailsCheckedAt": "2026-12-19T01:27:24.186Z"
-    },
-    {
-      "schemaVersion": 1,
-      "title": "[스페셜 월픽 (12/17~12/30)] 귤메달",
-      "edition": "special",
-      "month": "2026-12",
-      "saleStart": "2026-12-17",
-      "saleEnd": "2026-12-30",
-      "roastery": "귤메달",
-      "sourceUrl": "https://unspecialty.com/product/detail.html?product_no=1226",
-      "detailSourceUrl": "https://unspecialty-community-bucket.s3.ap-northeast-2.amazonaws.com/gyulmedal_202612/gyulmedal_202612.json",
-      "sourceCheckedAt": "2026-12-19T01:27:24.609Z",
-      "items": [],
-      "goods": [
-        {
-          "id": "1226-g39338b7c",
-          "name": "언스페셜티 ONLY 에디션 (감귤 1kg + 레드향 1kg + 오렌지필쇼콜라)",
-          "nameEnglish": "Unspecialty Only Edition",
-          "kind": "기타 상품"
-        },
-        {
-          "id": "1226-g3b4607b6",
-          "name": "귤 취향키트 (4종 × 2set)",
-          "nameEnglish": "Citrus Taste Kit",
-          "kind": "기타 상품"
-        },
-        {
-          "id": "1226-g2c2f7812",
-          "name": "윈터프린스 (3kg)",
-          "nameEnglish": "Winter Prince",
-          "kind": "기타 상품"
-        },
-        {
-          "id": "1226-g617f248",
-          "name": "같은 크기 다른 맛 (감귤 1kg + 홍매향 1kg)",
-          "nameEnglish": "Same Size, Different Taste",
-          "kind": "기타 상품"
-        },
-        {
-          "id": "1226-g1154f402",
-          "name": "붉은 귤 두 가지 (레드향 1kg + 홍매향 1kg)",
-          "nameEnglish": "Two Red Citrus",
-          "kind": "기타 상품"
-        },
-        {
-          "id": "1226-gc3959b09",
-          "name": "생김새부터 다른 둘 (레드향 1kg + 한라봉 1kg)",
-          "nameEnglish": "Different by Look",
-          "kind": "기타 상품"
-        },
-        {
-          "id": "1226-g1bbf6337",
-          "name": "감귤 초코딥스",
-          "nameEnglish": "Tangerine Choco Dips",
-          "kind": "기타 상품"
-        },
-        {
-          "id": "1226-gf10440bd",
-          "name": "귤 말랭이 (3ea)",
-          "nameEnglish": "Dried Tangerine",
-          "kind": "기타 상품"
-        },
-        {
-          "id": "1226-g114aef30",
-          "name": "오렌지필쇼콜라",
-          "nameEnglish": "Orange Peel Chocolat",
-          "kind": "기타 상품"
-        },
-        {
-          "id": "1226-gb3c88c7c",
-          "name": "레몬필쇼콜라",
-          "nameEnglish": "Lemon Peel Chocolat",
-          "kind": "기타 상품"
-        }
-      ],
-      "detailsCheckedAt": "2026-12-19T01:27:24.609Z"
+      "detailsCheckedAt": "2026-12-27T03:22:47.118Z"
     },
     {
       "schemaVersion": 1,
@@ -10231,7 +10408,7 @@
       "roastery": "오페퍼",
       "sourceUrl": "https://unspecialty.com/product/detail.html?product_no=1204",
       "detailSourceUrl": "https://unspecialty-community-bucket.s3.ap-northeast-2.amazonaws.com/opepper_202612/opepper_202612.json",
-      "sourceCheckedAt": "2026-12-19T01:27:25.035Z",
+      "sourceCheckedAt": "2026-12-27T03:23:18.911Z",
       "items": [],
       "goods": [
         {
@@ -10331,7 +10508,7 @@
           "kind": "도구"
         }
       ],
-      "detailsCheckedAt": "2026-12-19T01:27:25.035Z"
+      "detailsCheckedAt": "2026-12-27T03:23:18.911Z"
     },
     {
       "schemaVersion": 1,
