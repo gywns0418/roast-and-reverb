@@ -337,4 +337,6 @@ html body .page-monthly-pick .monthly-library-filters .monthly-taste-examples bu
 
 /* Policy footer sits beside the fixed sidebar, not under it; no tab bar to clear on PC. */
 html body:has(.app-shell) .rr-policy-footer { margin-left: 218px; max-width: none; padding: 20px 40px 32px; border-top: 1px solid var(--rs-line); }
+/* Five or more series: stack title over details so narrow buttons stay readable. */
+html body .page-monthly-pick .monthly-library-results .monthly-editions:has(button:nth-child(5)) button { flex-direction: column; align-items: flex-start; justify-content: center; gap: 4px; padding: 10px 12px !important; }
 }
