@@ -166,3 +166,15 @@ test("sale periods and openings that cross New Year keep the right years", () =>
   assert.equal(product.items[0].openDate, "2027-01-03");
   assert.equal(product.items[0].availability, "upcoming");
 });
+test("both vendor labels for the roast point fill roast and the dark flag", () => {
+  const roastOf = (label, value) => normalizeMonthlySource(
+    { ...monthlyEdition("[1월 커피 월픽 (1/1~1/31)] Roaster", new Date("2027-01-01T03:00:00Z")), sourceUrl: "https://unspecialty.com/product/detail.html?product_no=1" },
+    { items: [{ name: "#1 Coffee", type: "single origin", details: { specs: label ? [{ label, value }] : [] } }] },
+    new Date("2027-01-01T03:00:00Z"),
+  ).items[0];
+  for (const label of ["로스팅 포인트", "로스팅"]) {
+    assert.deepEqual([roastOf(label, "Dark #50").roast, roastOf(label, "Dark #50").darkRoast], ["Dark #50", true], label);
+    assert.equal(roastOf(label, "Light #110").darkRoast, false, label);
+  }
+  assert.equal(roastOf().roast, "");
+});
