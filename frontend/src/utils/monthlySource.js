@@ -151,6 +151,8 @@ export function normalizeMonthlySource(metadata, data, now = new Date()) {
         }));
       const spec = (label) =>
         specs.find((row) => row.label === label)?.value || "";
+      // The vendor renamed this label from "로스팅 포인트" to "로스팅" in November 2026.
+      const roast = spec("로스팅 포인트") || spec("로스팅");
       const name = cleanName(item.name);
       const variants = Object.values(metadata.stock || {}).filter(
         (row) => cleanName(row.option_value_orginal?.[0] || "") === name,
@@ -196,7 +198,7 @@ export function normalizeMonthlySource(metadata, data, now = new Date()) {
         region: spec("지역"),
         variety: spec("품종"),
         process: spec("가공 방식"),
-        roast: spec("로스팅 포인트"),
+        roast,
         flavors: spec("컵 노트")
           .split(/[,，]/)
           .map((note) => note.trim())
@@ -223,7 +225,7 @@ export function normalizeMonthlySource(metadata, data, now = new Date()) {
         availability,
         sourceUpdatedAt: item.details?.updatedAt || null,
         decaf: /decaf|디카페인/i.test(name + spec("가공 방식")),
-        darkRoast: /\bdark\b|다크/i.test(spec("로스팅 포인트")),
+        darkRoast: /\bdark\b|다크/i.test(roast),
         // Vendor gauges and cup notes are product facts, never a personal tasting score.
         summary: [spec("국가"), spec("품종"), spec("가공 방식")]
           .filter(Boolean)
