@@ -11,7 +11,7 @@
       "roastery": "에어리",
       "sourceUrl": "https://unspecialty.com/product/detail.html?product_no=1189",
       "detailSourceUrl": "https://d22c6ea6lqg2pi.cloudfront.net/AERY2/AERY2.json",
-      "sourceCheckedAt": "2027-01-01T00:10:05.602Z",
+      "sourceCheckedAt": "2027-01-02T03:00:02.205Z",
       "items": [
         {
           "id": "1189-b799263f3",
@@ -1222,7 +1222,7 @@
             }
           ],
           "openDate": "2027-01-01",
-          "availability": "available",
+          "availability": "sold-out",
           "sourceUpdatedAt": "2026-12-30T23:20:21+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -1502,7 +1502,7 @@
             }
           ],
           "openDate": "2027-01-01",
-          "availability": "available",
+          "availability": "sold-out",
           "sourceUpdatedAt": "2026-12-31T11:26:24+09:00",
           "decaf": false,
           "darkRoast": false,
@@ -4230,14 +4230,14 @@
         },
         {
           "id": "1189-48",
-          "name": "#48 파나마 밤비토 에스테이트 게이샤 CRD + DRD 내추럴",
-          "originalName": "[1.11 오픈] #48 파나마 밤비토 에스테이트 게이샤 CRD + DRD 내추럴",
-          "nameEnglish": "Panama Bambito Estate Geisha CRD + DRD Natural",
+          "name": "#48 파나마 밤비토 에스테이트 게이샤 CF + DRD 내추럴",
+          "originalName": "[1.11 오픈] #48 파나마 밤비토 에스테이트 게이샤 CF + DRD 내추럴",
+          "nameEnglish": "Panama Bambito Estate Geisha CF + DRD Natural",
           "category": "special single",
           "origin": "Panama",
           "region": "Bambito, Tierras Altas, Chiriquí",
           "variety": "Geisha",
-          "process": "CRD + DRD Natural",
+          "process": "CF + DRD Natural",
           "roast": "Light #110~113 / Loring S15",
           "flavors": [
             "장미",
@@ -4290,7 +4290,7 @@
             },
             {
               "label": "가공 방식",
-              "value": "CRD + DRD Natural"
+              "value": "CF + DRD Natural"
             },
             {
               "label": "수확연월",
@@ -4319,10 +4319,10 @@
           ],
           "openDate": "2027-01-11",
           "availability": "upcoming",
-          "sourceUpdatedAt": "2026-12-23T23:10:08+09:00",
+          "sourceUpdatedAt": "2027-01-01T14:23:04+09:00",
           "decaf": false,
           "darkRoast": false,
-          "summary": "Panama · Geisha · CRD + DRD Natural"
+          "summary": "Panama · Geisha · CF + DRD Natural"
         },
         {
           "id": "1189-49",
@@ -5721,7 +5721,7 @@
           "summary": ""
         }
       ],
-      "detailsCheckedAt": "2027-01-01T00:10:05.605Z"
+      "detailsCheckedAt": "2027-01-02T03:00:02.208Z"
     },
     {
       "schemaVersion": 1,
